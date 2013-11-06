@@ -14,7 +14,7 @@ You'll need to register with FIRST Robotics Competition as an official member of
 
 1. Sign up with FRC. See one of the mentors to get the paperwork and the rest of the instructions.
 1. Join our [Google Group](https://groups.google.com/forum/#!forum/frc-4931-info) by sending an email to `frc4931 at gmail.com` and requesting an invitation. Please include in that email your full name and your parents' names.
-1. Create a free account on [GitHub.com], and then email `frc4931 at gmail.com` to request access to the repository.
+1. Create a free account on [GitHub.com](), and then email `frc4931 at gmail.com` to request access to the repository.
 1. If you use a calendar application that supports iCal, copy [this link to our iCal feed] (https://www.google.com/calendar/ical/frc4931%40gmail.com/public/basic.ics) and then:
  * For Outlook, follow the [instructions for subscribing](http://office.microsoft.com/en-us/outlook-help/see-your-google-calendar-in-outlook-HA104035602.aspx).
  * For Apple iCal on OS X see [this tutorial](https://support.google.com/calendar/answer/37100?hl=en) -- if you are using calendar syncing with iCloud on your Mac and iOS devices, doing this on your Mac should automatically add your calendar to your iOS devices.
