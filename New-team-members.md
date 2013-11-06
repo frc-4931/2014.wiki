@@ -1,0 +1,30 @@
+Welcome to the FRC 4931 team! This page outlines some of the things that you'll want to do to become fully involved.
+
+### The services we use
+
+We use a couple of online services:
+
+* [Google Group](https://groups.google.com/forum/#!forum/frc-4931-info) for group discussions and information. This works just like email, except that you send your email to frc-4931-info@googlegroups.com and it will be send to the whole group. And just reply to any email you get from the group. No worrying about individual email addresses.
+* [GitHub.com](https://github.com/frc-4931/2014) as an online repository of files, pictures, tasks, documentation, and any code we want to open source.
+* A shared calendar with all of our meetings and planned events. You can [view it online](https://www.google.com/calendar/embed?src=frc4931%40gmail.com&ctz=America/Chicago) or add it to your calendar application that supports iCal (see below).
+
+### Getting set up
+
+You'll need to register with FIRST Robotics Competition as an official member of the FRC#4931 team; see one of the mentors to get the paperwork and the rest of the instructions. Then, simply sign up with each of the services.
+
+1. Sign up with FRC. See one of the mentors to get the paperwork and the rest of the instructions.
+1. Join our [Google Group](https://groups.google.com/forum/#!forum/frc-4931-info) by sending an email to `frc4931 at gmail.com` and requesting an invitation. Please include in that email your full name and your parents' names.
+1. Create a free account on [GitHub.com], and then email `frc4931 at gmail.com` to request access to the repository.
+1. If you use a calendar application that supports iCal, copy [this link to our iCal feed] (https://www.google.com/calendar/ical/frc4931%40gmail.com/public/basic.ics) and then:
+ * For Outlook, follow the [instructions for subscribing](http://office.microsoft.com/en-us/outlook-help/see-your-google-calendar-in-outlook-HA104035602.aspx).
+ * For Apple iCal on OS X see [this tutorial](https://support.google.com/calendar/answer/37100?hl=en) -- if you are using calendar syncing with iCloud on your Mac and iOS devices, doing this on your Mac should automatically add your calendar to your iOS devices.
+ * For other applications, follow the instructions for subscribing to an "iCal" calendar feed in your application.
+
+### Tools and applications
+
+There are are some tools and applications that you may want to install locally on your laptop or computer. These are not required, and not all students will need them.
+
+* The [GitHub for Mac](http://mac.github.com) or [GitHub for Windows](http://windows.github.com) desktop applications allow you to upload and manage the [files and code in our repository](https://github.com/frc-4931/2014). All other GitHub functionality (wiki, issues, reading files/code, etc.) is all accessible online via your browser.
+* National Instruments LabVIEW FRC 2013 is the graphical programming environment used to program the robots. This is only installable via a CD (see Mr. Johnson), but once installed it should download the updates. *At this time, our team is only using LabVIEW.*
+* Wind River C/C++ environment is the development environment for using the C/C++ languages to program the robots. This is only installable via a CD (see Mr. Johnson). *At this time, our team is _not_ using C/C++, but we plan to consider it after the 2014 competition.*
+* Java FRC Integrated Development Environment (IDE) is available [online](http://wpilib.screenstepslive.com/s/3120/m/7885).  *At this time, our team is _not_ using Java, but we plan to consider it after the 2014 competition.*
