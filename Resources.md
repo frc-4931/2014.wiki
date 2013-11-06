@@ -7,3 +7,7 @@ We've accumulated some good online resources.
 * [Getting Started with the 2013 FRC Control System (PDF)](http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2013/GettingStartedwiththe2013FRCControlSystem.pdf)
 * [NI RoCK with 2013 C-Base Chassis (am-2289)](http://www.andymark.com/product-p/am-2289.htm) from AndyMark
 * [2013 FRC Control System](http://wpilib.screenstepslive.com/s/3120) documentation, including how to get started with the chassis and with the LabVIEW, C/C++, Java programming environments.
+
+### Social media
+
+* [Official FIRST](https://twitter.com/FIRSTweets) Twitter account.
