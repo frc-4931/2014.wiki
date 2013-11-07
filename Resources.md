@@ -1,4 +1,4 @@
-We've accumulated some good online resources.
+We've accumulated some good online resources from FIRST, other teams, and other sites.
 
 ### General links
 * [Inbox Zero](http://inboxzero.com) and the infamous [Merlin Mann video](http://inboxzero.com/video)
