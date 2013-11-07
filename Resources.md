@@ -42,4 +42,5 @@ We've accumulated some good online resources.
 * [FRC Sensor Manual (PDF)](http://www.usfirst.org/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2011_Assets/Kit_of_Parts/2011_Sensor_Manual.pdf)
 * [FRC Motor (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Motor%20Presentation.pdf)
 * [FRC Pneumatics (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Pneumatics.pdf)
+* [FRC Bumpers (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Bumpers.pdf)
 * [FRC Steering and Wheels (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Steering%20and%20Wheels.pdf)
