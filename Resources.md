@@ -14,4 +14,4 @@ We've accumulated some good online resources.
 
 ### Videos
 
-* [Effective FIRST Strategies for Design & Competition](http://www.youtube.com/watch?v=smWy7FQ8jLE&feature=youtu.be)
+* [Effective FIRST Strategies for Design & Competition](http://www.youtube.com/watch?v=smWy7FQ8jLE&feature=youtu.be) (Last year's presentation is also [available as a PDF](http://www.simbotics.org/files/pdf/effective_first_strategies.pdf).)
