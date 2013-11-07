@@ -11,3 +11,7 @@ We've accumulated some good online resources.
 ### Social media
 
 * [Official FIRST](https://twitter.com/FIRSTweets) Twitter account.
+
+### Videos
+
+* [Effective FIRST Strategies for Design & Competition](http://www.youtube.com/watch?v=smWy7FQ8jLE&feature=youtu.be)
