@@ -6,12 +6,15 @@ We've accumulated some good online resources.
 ### General FRC links
 * [Getting Started with the 2013 FRC Control System (PDF)](http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2013/GettingStartedwiththe2013FRCControlSystem.pdf)
 * [NI RoCK with 2013 C-Base Chassis (am-2289)](http://www.andymark.com/product-p/am-2289.htm) from AndyMark
-* [2013 FRC Control System](http://wpilib.screenstepslive.com/s/3120) documentation, including how to get started with the chassis and with the LabVIEW, C/C++, Java programming environments.
 * [2014 FRC Ask an Expert Call: Scholarships (video)](http://www.youtube.com/watch?v=LcczqFoQ9AQ)
 
 ### Social media
 
 * [Official FIRST](https://twitter.com/FIRSTweets) Twitter account.
+
+### iOS Apps
+* [FIRST Manual](https://itunes.apple.com/us/app/frc-manual/id488793605?mt=8) - The official rules
+* [SimPhone](http://www.simbotics.org/resources/app) - from Team 1114 with tutorials, videos, tips, etc.
 
 ### Strategy, Design, etc.
 
@@ -20,3 +23,21 @@ We've accumulated some good online resources.
  * [SimPhone](http://www.simbotics.org/resources/app) is a iOS app (including iPad version) with lots of useful information (including tutorials and tips).
  * [Robot design](http://www.simbotics.org/resources/robot-design) and [mobility](http://www.simbotics.org/resources/mobility)
  * [Team management](http://www.simbotics.org/resources/team-management) tips
+* [Rookie Advice (PDF)](https://github.com/frc-4931/files/blob/master/Rookie%20Advice.pdf) generated from http://www.chiefdelphi.com/media/papers/download/2851
+* [8020 Aluminum (PDF)](https://github.com/frc-4931/files/blob/master/8020%20Aluminum.pdf)
+* 2013 Documents
+ * [Official FRC 2013 Kit Of Parts](http://www.usfirst.org/roboticsprograms/frc/2013-kit-of-parts) documentation, including control system, technical resources (pneumatics, data diagrams, etc.)
+ * [JVN DesignCalculation spreadsheet](http://www.chiefdelphi.com/media/papers/2755)
+ * [2013 FRC Control System](http://wpilib.screenstepslive.com/s/3120) documentation, including how to get started with the chassis and with the LabVIEW, C/C++, Java programming environments.
+* 2011 Documents
+ * Boeing Training presentations:
+    * [FRC Drive Train Design (PDF)](https://github.com/frc-4931/files/blob/master/2011%20FRC%20Drive%20Train%20Design.pdf)
+    * [FRC Electrical System Sensors (PDF)](https://github.com/frc-4931/files/blob/master/2011%20FRC%20Electrical%20System%20%26%20Sensors.pdf)
+    * [FRC Mechanisms (PDF)](https://github.com/frc-4931/files/blob/master/2011%20FRC%20Mechanisms.pdf)
+    * [FRC Task Analysis (PDF)](https://github.com/frc-4931/files/blob/master/2011%20FRC%20Task%20Analysis%20and%20Strategy.pdf)
+ * [FRC Data Diagram (PDF)](https://github.com/frc-4931/files/blob/master/2011%20Robot%20Data%20Diagram%20(PWM-only).pdf)
+ * [FRC Power Distribution Diagram (PDF)](https://github.com/frc-4931/files/blob/master/2011%20Robot%20Data%20Power%20Distribution%20Diagram%20(alt%2024V).pdf)
+ * [FRC Sensor Manual (PDF)](http://www.usfirst.org/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2011_Assets/Kit_of_Parts/2011_Sensor_Manual.pdf)
+ * [FRC Motor (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Motor%20Presentation.pdf)
+ * [FRC Pneumatics (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Pneumatics.pdf)
+ * [FRC Steering and Wheels (PDF)](https://github.com/frc-4931/files/blob/master/FRC%20Steering%20and%20Wheels.pdf)
