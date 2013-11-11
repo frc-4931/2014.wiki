@@ -7,3 +7,13 @@
 * Bank of Edwardsville
 * _Other Computer Repair Shops_
 * Home Depot/other hardware stores
+
+* Kickstarter
+    _need informational page_
+
+### Potential Fundraisers
+
+* Candy sale
+* Annie's profit night/selling at school
+* Donut sale
+
