@@ -6,6 +6,7 @@ We've accumulated some good online resources from FIRST, other teams, and other 
 ### Social media
 
 * [Official FIRST](https://twitter.com/FIRSTweets) Twitter account.
+* [The Team's Twitter Account](https://twitter.com/FRC4931)
 
 ### iOS Apps
 * [FIRST Manual](https://itunes.apple.com/us/app/frc-manual/id488793605?mt=8) - The official rules
@@ -44,4 +45,3 @@ We've accumulated some good online resources from FIRST, other teams, and other 
 
 ### Miscellaneous
 * [2014 FRC Ask an Expert Call: Scholarships (video)](http://www.youtube.com/watch?v=LcczqFoQ9AQ)
-
