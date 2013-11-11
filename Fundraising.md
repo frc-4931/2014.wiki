@@ -6,3 +6,4 @@
 * Scott Credit Union
 * Bank of Edwardsville
 * _Other Computer Repair Shops_
+* Home Depot/other hardware stores
