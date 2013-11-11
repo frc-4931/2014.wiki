@@ -2,8 +2,7 @@
 
 * Mac Xperts
 * Minuteman Press
-
-[ThinkTank](http://thinktank.com)
-
-
-This is a paragraph. ~~This is a~~ paragraph. This is a paragraph. This is a paragraph. 
+* Think Tank
+* Scott Credit Union
+* Bank of Edwardsville
+* _Other Computer Repair Shops_
