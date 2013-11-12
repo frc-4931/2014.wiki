@@ -1,4 +1,4 @@
-* [[New Team Members]]
+* [[Join the team]]
 * [[Documents]]
 * [[Resources]]
 * [[Inventory]]
