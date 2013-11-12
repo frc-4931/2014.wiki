@@ -1,0 +1,47 @@
+This page documents the acquired and needed inventory of tools, parts, and other equipment.
+
+### On Hand
+
+The team has the following tools, parts, and materials. 
+
+| Item Description | Category | Quantity |
+|------------------|:--------:|:--------:|
+| 1/4-20 nylon hex nut | Materials | n/a |
+
+### Needed
+
+We are looking to acquire the following tools, parts, materials and other items. _If you or anyone else can help provision some of these items, please [let us know](mailto:frc4931@gmail.com)_.
+
+> When adding to this list, please provide sufficient detail to enable ordering and to justify the purchase.
+> Please provide a link if the item is available online.
+
+| Item Description (including part # of applicable) | Category | Possible Source | Quantity | Est. Cost (Each) |
+|---------------------------------------------------|:--------:|-----------------|:--------:|-----------------:|
+| Fire extinguisher | Safety | | 2 | |
+| Safety glasses | Safety | | 16 | |
+| Ear plugs | Safety | | >100 pair | |
+| Multimeter | Tools | | 1-2 | |
+| Drill/driver (multiple) | Tools | | 2-4 | |
+| Metal drill bits (various sizes) | Tools | | 2 sets | |
+| Wood drill bits (various sizes) | Tools | | 2 sets | |
+| Socket set (english preferred, metric appreciated) | Tools | | 2 sets | |
+| Box wrench set (english sizes) | Tools | | 2 sets | |
+| Allen wrenches (english and metric) | Tools | | 2 sets | |
+| Spare batteries $89 for two, plus spare battery cables & connectors | Materials | AndyMark? | 2 | $45 
+| Alternate wheel types (buy/borrow from O'Fallon?) | Materials | AndyMark or O'Fallon | 2 | $45 
+| Sprockets (various sizes) | Materials | | | |
+| Chains (sizes?) | Materials | | | |
+| Belts (sizes?) | Materials | | | |
+| Motor controller (details?) | Materials | | | |
+| Hex bolts, 10-32 various lengths | Materials | | | |
+| Hex bolts, 1/4-20 various lengths | Materials | | | |
+| Hex bolts, 3/8-16 various lengths | Materials | | | |
+| Powerpole connector kits [AM-2198](http://www.andymark.com/product-p/am-2198.htm)| Materials | AndyMark | 4 | $12 | 
+| Electrical connector kit with mix of ring, spade, etc. lugs of many sizes| Materials | | | |
+| Wire spool, red 10 gage | Materials | | | |
+| Wire spool, red 12 gage | Materials | | | |
+| Wire spool, red 14 gage | Materials | | | |
+| Wire spool, black 10 gage | Materials | | | |
+| Wire spool, black 12 gage | Materials | | | |
+| Wire spool, black 14 gage | Materials | | | |
+
