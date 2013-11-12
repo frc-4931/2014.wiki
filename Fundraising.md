@@ -17,3 +17,4 @@
 * Annie's profit night/selling at school
 * Donut sale
 * Pizza / Gooey Butter Cake sales
+* Robotics camps/competitions
