@@ -44,6 +44,9 @@ We are looking to acquire the following tools, parts, materials and other items.
 | Hex bolts, 10-32 various lengths | Materials | | | |
 | Hex bolts, 1/4-20 various lengths | Materials | | | |
 | Hex bolts, 3/8-16 various lengths | Materials | | | |
+| 80/20 aluminum extrusion T-Slot extrusion, 10 series 1"x1" | Materials | 15% off at [Neff Power](http://www.neffpower.com) | ~30' | |
+| 80/20 aluminum extrusion T-Slot extrusion, 10 series 1"x2" | Materials | 15% off at [Neff Power](http://www.neffpower.com) | ~30' | |
+| 80/20 aluminum extrusion T-Slot extrusion, 10 series 1"x0.5" | Materials | 15% off at [Neff Power](http://www.neffpower.com) | ~30' | |
 | Powerpole connector kits [AM-2198](http://www.andymark.com/product-p/am-2198.htm)| Materials | AndyMark | 4 | $12 | 
 | Electrical connector kit with mix of ring, spade, etc. lugs of many sizes| Materials | | | |
 | Wire spool, red 10 gage | Materials | | | |
