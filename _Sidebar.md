@@ -1,4 +1,5 @@
 * [[New Team Members]]
 * [[Documents]]
 * [[Resources]]
+* [[Inventory]]
 * [[Fundraising]]
