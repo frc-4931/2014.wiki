@@ -21,12 +21,20 @@ We are looking to acquire the following tools, parts, materials and other items.
 | Safety glasses | Safety | | 16 | |
 | Ear plugs | Safety | | >100 pair | |
 | Multimeter | Tools | | 1-2 | |
-| Drill/driver (multiple) | Tools | | 2-4 | |
+| Screwdrivers (various sizes), Craftsman ideal | Tools | | | |
+| Socket set (english preferred, metric appreciated), Craftsman or Snap-on ideal | Tools | | 2 sets | |
+| Box wrench set (english sizes), Craftsman or Snapon ideal | Tools | | 2 sets | |
+| Allen wrenches (english and metric) | Tools | | 2 sets | |
+| Cordless drill/driver | Tools | | 2-4 | |
+| Hacksaw | Tools | | 1-2 | |
+| Wire stripper/crimper | Tools | | 1-2 | |
+| Wire cutter | Tools | | 1-2 | |
+| Jigsaw | Tools | | 1+ | |
+| Bandsaw | Tools | | 1+ | |
+| Drillpress | Tools | | 1+ | |
+| Small lathe | Tools | | 1+ | |
 | Metal drill bits (various sizes) | Tools | | 2 sets | |
 | Wood drill bits (various sizes) | Tools | | 2 sets | |
-| Socket set (english preferred, metric appreciated) | Tools | | 2 sets | |
-| Box wrench set (english sizes) | Tools | | 2 sets | |
-| Allen wrenches (english and metric) | Tools | | 2 sets | |
 | Spare batteries $89 for two, plus spare battery cables & connectors | Materials | AndyMark? | 2 | $45 
 | Alternate wheel types (buy/borrow from O'Fallon?) | Materials | AndyMark or O'Fallon | 2 | $45 
 | Sprockets (various sizes) | Materials | | | |
@@ -44,4 +52,3 @@ We are looking to acquire the following tools, parts, materials and other items.
 | Wire spool, black 10 gage | Materials | | | |
 | Wire spool, black 12 gage | Materials | | | |
 | Wire spool, black 14 gage | Materials | | | |
-
