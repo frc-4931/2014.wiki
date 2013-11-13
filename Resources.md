@@ -7,6 +7,8 @@ We've accumulated some good online resources from FIRST, other teams, and other 
 
 * [Official FIRST](https://twitter.com/FIRSTweets) Twitter account.
 * [The Team's Twitter Account](https://twitter.com/FRC4931)
+* [The Team's Facebook Account](http://www.facebook.com/groups/1375591762687278/)
+* [Edwardsville Robotics Club Facebook Account](http://www.facebook.com/groups/edwardsvillerobotics/)
 
 ### iOS Apps
 * [FIRST Manual](https://itunes.apple.com/us/app/frc-manual/id488793605?mt=8) - The official rules
