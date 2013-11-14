@@ -1,4 +1,4 @@
-Welcome to the FRC 4931 team! This page outlines some of the things that you'll want to do to become fully involved.
+Welcome to the FRC 4931 team! This page outlines some of the things that you'll want to do to become fully involved. Also check out our [information for parents](Parents).
 
 ### The services we use
 
