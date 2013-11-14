@@ -10,7 +10,7 @@ The busiest time for the team will be during the competition season. Teams get t
 #### Our Goal
 Our goal for the team is to inspire your students to become more involved in science, technology and engineering, and have a lot of fun doing it. We strive to foster self-confidence, communication, leadership, and other skills and qualities they will be able to use for the rest of their lives.
 
-One way we try to achieve this is by creating an environment very much like a technology company or startup, and to have the students do as much of the work as possible. That includes designing, building, wiring and programming the robots, but it also includes administration, creating and maintaining the team's brand, accounting, finance and fundraising, outreach to the community via the web and social media, working with sponsors and partners, etc. Of course our mentors are here to guide and help the students.
+One way we try to achieve this is by creating an environment very much like a technology company or startup, and to have the students do as much of the work as possible. That includes designing, building, wiring and programming the robots, but it also includes administration, creating and maintaining the team's brand, accounting, finance and fundraising, outreach to the community via the web and social media, working with sponsors and partners, etc. In fact, the students decide how they want to organize the team and distribute the work. Of course our mentors are here to guide and help the students.
 
 #### Meetings
 Our team is a rookie team, so there is a lot to learn even before the competition season starts. We try to meet at least once a week (currently Wednesday evenings) to bring the students together to work on their tasks. When possible, we also meet at other times convenient for most of the team.
@@ -34,3 +34,5 @@ and then:
  * For Outlook, follow the [instructions for subscribing](http://office.microsoft.com/en-us/outlook-help/see-your-google-calendar-in-outlook-HA104035602.aspx).
  * For Apple iCal on OS X see [this tutorial](https://support.google.com/calendar/answer/37100?hl=en) -- if you are using calendar syncing with iCloud on your Mac and iOS devices, doing this on your Mac should automatically add your calendar to your iOS devices.
  * For other applications, follow the instructions for subscribing to an "iCal" calendar feed in your application.
+
+BTW, we don't set a reminder on any of the events. We can revisit that decision if most people would prefer a reminder of some kind.
