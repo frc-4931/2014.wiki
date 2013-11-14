@@ -18,7 +18,9 @@ Our team is a rookie team, so there is a lot to learn even before the competitio
 We don't yet have a regular build site, but St. John's United Methodist Church has been gracious to give us a temporary home. We do have to pack everything up at the end of each meeting, so we're working hard to find a more regular facility where we can leave our equipment and also cut wood and metal. We have some leads, but nothing is certain. If you have any ideas, please let one of the mentors know!
 
 #### Google Groups
-The team uses Google Groups to communicate with students, mentors and parents. We try to keep the volume down, but sometimes there’s a lot to discuss. Only members can read or post; we may consider opening it up more in the future. You can ask for an invitation by sending an emailing with your name(s), address and student's name to `frc4931 at gmail.com`.
+The team uses Google Groups to communicate with students, mentors and parents. We try to keep the volume down, but sometimes there’s a lot to discuss. Only members can read or post; we may consider opening it up more in the future.
+
+We would like at least one parent of every student to be a member of the Google Group so that they are aware of the meetings and other activities. You can ask for an invitation by sending an emailing with your name(s), address and student's name to `frc4931 at gmail.com`.
 
 When you accept the invitation, you should get to choose whether you want to receive all email or a daily digest. Otherwise, it's just like using email. Anyone in the group can send an email to [frc-4931-info@googlegroups.com](mailto:frc-4931-info@googlegroups.com), and the message will be sent to all group members. To reply to someone else's message, simply "reply" or "reply-all" via email and include your response.
 
