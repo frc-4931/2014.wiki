@@ -1,4 +1,5 @@
-* [[Join the team]]
+* [Join our team!](Join the team)
+* [For parents](Parents)
 * [[Documents]]
 * [[Resources]]
 * [[Inventory]]
