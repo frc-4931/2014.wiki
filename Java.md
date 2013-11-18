@@ -87,7 +87,7 @@ Expand the `PrototypeCommandDriveRobot` project and its `src` folder to see pack
 
 ### Compile a project
 
-To compile the source code in a project, simply **select the project** (e.g., `PrototypeCommandDriveRobot`) in the "Package Explorer" tab, and then choose "**`Run->External Tools->Compile`**". (Or, look in the toolbar for the pull-down button with a white arrow in a green circle and a red toolbox under the green circle. The "`Compile`" choice will be in that pull-down menu, too.) The following should be displayed in the "Console" tab:
+To compile the source code in a project, simply **select the project** (e.g., `PrototypeCommandDriveRobot`) in the "Package Explorer" tab, and then choose `Run->External Tools->Compile`. (Or, look in the toolbar for the pull-down button with a white arrow in a green circle and a red toolbox under the green circle. The `Compile` choice will be in that pull-down menu, too.) The following should be displayed in the "Console" tab:
 
 ```
 Buildfile: /Users/rhauch/Documents/FRC/frc4931-2014/PrototypeCommandDriveRobot/build.xml
@@ -105,13 +105,21 @@ BUILD SUCCESSFUL
 Total time: 1 second
 ```
 
-To compile another project, simply select it and run the same "`Compile`" build tool. Do not select any of the non-Java projects, as they might mess up the build commands.
+To compile another project, simply select it and run the same `Compile` build tool. Do not select any of the non-Java projects, as they might mess up the build commands.
 
 ### Deploying a project
 
-Deploying a project is just as easy, assuming that you've already configured your computer with the hard-coded IP address (e.g., **`10.49.31.6`** for our team) expected by the FRC networking. (The Classmate computer with the DriversStation should use **`10.49.31.5`**.) Our team's robots will always use the **`10.49.31.2` IP address.
+Before you can deploy the compiled code to the robot, your computer has to be configured with a static IP address that is on the same subnet as the robot and the WiFi base station. By FRC convention, the static IP addresses of our equipment will incorporates the team's number (e.g., 4931):
 
-Select the project (e.g., `PrototypeCommandDriveRobot`) in the "Package Explorer" tab, and then choose "**`Run->External Tools->Deploy`**".
+* `10.49.31.2` for the robot
+* `10.49.31.5` for the Classmate computer with the Drivers Station (provided by FRC in the kit of parts)
+* `10.49.31.x` for all other computers; each programmer should pick for `x` a unique value greater than 20
+
+See [this page](https://github.com/Team254/FRC-2013/wiki/Deploying-Code) for more details.
+
+Once your computer is using a static IP address, then deploying the project is very easy:
+
+* Select the project (e.g., `PrototypeCommandDriveRobot`) in the "Package Explorer" tab, and then choose `Run->External Tools->Deploy`.
 
 ### Making changes
 
