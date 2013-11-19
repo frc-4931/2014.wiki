@@ -1,3 +1,8 @@
+### Current Sponsors
+
+* [The Boeing Company](http://www.boeing.com/)
+* [St. John's United Methodist Church](http://www.thenewstjohns.com/)
+
 ### Potential Sponsors
 
 * Mac Xperts
