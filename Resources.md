@@ -14,6 +14,9 @@ We've accumulated some good online resources from [FIRST](http://www.usfirst.org
 * [FIRST Manual](https://itunes.apple.com/us/app/frc-manual/id488793605?mt=8) - The official rules
 * [SimPhone](http://www.simbotics.org/resources/app) - from Team 1114 with tutorials, videos, tips, etc.
 
+### Fundraising
+* [FIRST Fundraising Toolkit](http://www.usfirst.org/roboticsprograms/first-fundraising-toolkit)
+
 ### Strategy, Design, etc.
 
 * [2014 FRC Ask an Expert Call: Effective FIRST Strategies for Design & Competition (video)](http://www.youtube.com/watch?v=smWy7FQ8jLE&feature=youtu.be) See also [last year's presentation (PDF)](http://www.simbotics.org/files/pdf/effective_first_strategies.pdf) is also available. Lots of information on [Team 1114's website](http://www.simbotics.org/resources), too, including:
