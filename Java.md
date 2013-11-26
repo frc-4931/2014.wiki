@@ -123,4 +123,4 @@ Once your computer is using a static IP address, then deploying the project is v
 
 ### Making changes
 
-Todo
+See the [[Java Development Steps]] page for step-by-step instructions to modify the code and publish your changes.
