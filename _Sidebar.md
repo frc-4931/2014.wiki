@@ -4,4 +4,5 @@
 * [[Resources]]
 * [[Inventory]]
 * [[Fundraising]]
-* [[Using Java|Java]]
+* [[Set up Java|Java]]
+* [[Dev steps|Java Development Steps]]
