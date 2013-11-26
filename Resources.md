@@ -36,6 +36,7 @@ We've accumulated some good online resources from [FIRST](http://www.usfirst.org
 * [Basic robot base instructions](http://files.andymark.com/2013DriveSystemUserGuide.pdf)
 * [2013 FRC Electrical Assembly](http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2013/ElectricalAssembly.pdf)
 * [Robot Wiring Diagram](http://files.andymark.com/am-0948/schematic.pdf)
+* [Talon Motor Controller Users Manual](http://www.crosstheroadelectronics.com/Talon_User_Manual_1_3.pdf)
 
 #### 2011 Documents
 * Boeing Training presentations:
