@@ -3,6 +3,7 @@
 * [[Documents]]
 * [[Resources]]
 * [[Inventory]]
+* [[Safety]]
 * [[Fundraising]]
 * [[Set up Java|Java]]
 * [[Dev steps|Java Development Steps]]
