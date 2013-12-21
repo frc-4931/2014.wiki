@@ -7,3 +7,5 @@
 * [[Fundraising]]
 * [[Set up Java|Java]]
 * [[Dev steps|Java Development Steps]]
+* [[RobotConfig|Robot config]]
+* [[RobotParts|Robot parts]]

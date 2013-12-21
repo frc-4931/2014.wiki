@@ -1,27 +1,16 @@
-|| button # || label ||
-______________________________________
-controller set on X/
-|1|A|--
-|2|B|--
-|3|X|--
-|4|Y|--
-|5|LB|--
-|6|RB|--
-|7|Back|--
-|8|Start|--
-|9|Left axis|--
-|10|Right axis|
-_____________________________________
-controller set on D/
-|1|X|--
-|2|A|--
-|3|B|--
-|4|Y|--
-|5|LB|--
-|6|RB|--
-|7|LT|--
-|8|RT|--
-|9|Back|--
-|10|Start|--
-|11|Left axis|--
-|12|Right axis|
+### Logitech Controller Button Bindings
+
+| Button # | Labels on X | Labels on D |
+|----------|:----------:|:----------:|
+| 1  |A       |X|
+| 2  |B       |A|
+| 3  |X       |B|
+| 4  |Y       |Y|
+| 5  |LB       |LB|
+| 6  |RB       |RB|
+| 7  |Back       |LT|
+| 8  |Start      |RT|
+| 9  |Left axis  |Back|
+| 10 |Right axis |Start|
+| 11 |  _n/a_    | Left Axis|
+| 12 |  _n/a_    | Right Axis|
