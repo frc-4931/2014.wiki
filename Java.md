@@ -113,6 +113,7 @@ Before you can deploy the compiled code to the robot, your computer has to be co
 
 * `10.49.31.2` for the robot
 * `10.49.31.5` for the Classmate computer with the Drivers Station (provided by FRC in the kit of parts)
+* '10.49.31.6' for the computer used to image the cRIO (rarely used, revert to another IP when done)
 * `10.49.31.x` for all other computers; each programmer should pick for `x` a unique value greater than 20
 
 See [this page](https://github.com/Team254/FRC-2013/wiki/Deploying-Code) for more details.
