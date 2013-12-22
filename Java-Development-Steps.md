@@ -77,7 +77,7 @@ $ ant compile
 
 When you code compiles and you've staged your changes, then next thing you may want to do is try the code on the robot to make sure that your changes were effective and that they didn't break anything.
 
-> Note that sometimes you may not have all of the changes you want to make, and the robot code is not yet complete or runnable. That's fine, and you can always skip Step 3 and just commit your changes (Step 4).
+> Note that sometimes you may not have made all of the changes you know you want to make to address the issue, and the robot code is not yet complete or runnable. That's fine, and you can always skip Step 3 and just commit your changes (Step 4). But don't create a pull-request with changes that have not been run on the robot.
 
 To deploy your current code to the robot, you'll need to make sure that your computer is connected to the robot's bridge (e.g., "4931" for our first robot), and that your computer's IP address is "10.49.31.x", where "x" is 6 or higher. (Make sure that the value of "x" does not clash with anyone else's computer that might be connected to the robot's bridge.
 
