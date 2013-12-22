@@ -18,14 +18,24 @@ This may be confusing at first, but once you get the hang of using topic branche
 
 ### Step 0. Update your `master` branch
 
-Before you make any changes locally, the first step is to make sure that your local `master` branch is completely up-to-date with what has been put into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014).
+Before you make any changes locally, the first step is to make sure that you indeed have no local changes. To check, run the `git status` command from the top-level directory that contains all of our projects, and verify that the output matches the following:
+
+```
+$ git status
+# On branch master
+nothing to commit, working directory clean
+```
+
+(You might see something other than "master" there, and that's okay. The important this is that you see "nothing to commit, working directory clean".)
+
+Then you can bring your local 'master' branch completely up-to-date with what has been put into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014):
 
 ```
 $ git checkout master
 $ git pull upstream master
 ```
 
-The {{checkout}} command just ensures that you are on the "master" branch in your local git repository. The second command checks for recent changes in ‘upstream’ (the official repo on GitHub.com) that your local repo has not yet seen, and pulls them into your local repository’s ‘master’ branch (the branch that the first command ensures you are currently on).
+The `checkout` command just ensures that you are on the "master" branch in your local git repository. The second command checks for recent changes in ‘upstream’ (the official repo on GitHub.com) that your local repo has not yet seen, and pulls them into your local repository’s ‘master’ branch (the branch that the first command ensures you are currently on).
 
 Note: If you are just keeping a local copy of the Java code so you can build and deploy it to the robot, then you can stop here.
 
@@ -39,7 +49,7 @@ The command to create a new branch is:
 $ git checkout -b {new_branch_name}
 ```
 
-where `{new_branch_name}` is the name of your branch. So using our example of "issue-28", the command would be:
+where `{new_branch_name}` is the name of your branch. So using our example of using "issue-28" as our topic branch name, the command would be:
 
 ```
 $ git checkout -b issue-28
@@ -59,7 +69,13 @@ This will show you which files have been modified, and which files have been sta
 
 As you edit and save your changes inside Eclipse, the IDE will compile the code and tell you if you have any errors. This is by far the easiest way to make changes and verify they at least compile. Once they compile, you may be ready to try deploying the code -- with your changes -- to the robot. To do this, go back to your command line and run the `ant <target> <target> ...` command.
 
-To simply compile everything, use the `clean` and `compile` targets.
+To use `ant` you _must be inside the directory of a single robot project_. For example:
+
+```
+$ cd PrototypeCommandDriveRobot
+```
+
+Then you can use the `clean` and `compile` targets with the ant command:
 
 ```
 $ ant clean compile
@@ -79,7 +95,20 @@ When you code compiles and you've staged your changes, then next thing you may w
 
 > Note that sometimes you may not have made all of the changes you know you want to make to address the issue, and the robot code is not yet complete or runnable. That's fine, and you can always skip Step 3 and just commit your changes (Step 4). But don't create a pull-request with changes that have not been run on the robot.
 
-To deploy your current code to the robot, you'll need to make sure that your computer is connected to the robot's bridge (e.g., "4931" for our first robot), and that your computer's IP address is "10.49.31.x", where "x" is 6 or higher. (Make sure that the value of "x" does not clash with anyone else's computer that might be connected to the robot's bridge.
+To deploy _one of the robot projects_ in your current code to the robot, you'll need to make sure that your computer is connected to the robot's bridge (e.g., "4931" for our first robot), and that your computer's IP address is "10.49.31.x", where "x" is 6 or higher. (Make sure that the value of "x" does not clash with anyone else's computer that might be connected to the robot's bridge.
+
+Then make sure that you're still in the directory for the specific robot project you want to deploy:
+
+```
+$ pwd
+/Users/jsmith/dev/fork-2014
+```
+
+If you're not in the right directory, simply change directories. For example:
+
+```
+$ cd PrototypeCommandDriveRobot
+```
 
 Then you can run `ant` with the `deploy` and `run` targets:
 
@@ -399,6 +428,8 @@ One of the mentors will then be notified and will review your proposed changes, 
 At this point, your changes are still in the pull-request, and only one of the mentors can merge the changes into the official "upstream" repository. Once they do, you won't receive emails or notifications that commits have been merged, but you may get an email notification that the pull-request was closed. Or, if a pull-request was for a specific issue, then you might get an email notification when that issue is closed.
 
 Often you'll know somehow that the 'master' branch was changed, and you need to then pull the changes into your local Git.
+
+However, at this point your work on this issue may be done, so you can work on something else. Typically, this will be a different issue, and you'll start again with step 0 but you'll use a different topic branch.
 
 ### Step 9. Pull the changes (everyone)
 
