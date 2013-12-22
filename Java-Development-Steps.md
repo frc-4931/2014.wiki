@@ -305,7 +305,7 @@ $ git status
 #
 ```
 
-Notice that this means I had changed and then staged 5 files (including the `.gitignore` file), but after that I had changed two more files. Interestingly, the "DriveTrain.java" file has some changes that are saved while some additional changes that are not yet staged.
+Notice that the "DriveTrain.java" file has some changes that are saved and not-staged while some additional changes that are not yet staged. The "Robot.java" files has changes that are not yet staged.
 
 If you want to see _what_ changes are staged:
 
@@ -319,13 +319,13 @@ Or, if you want to see what changes have been made but not yet staged, then simp
 $ git diff
 ```
 
-But look again at the `git status` output above. It actually tells you want to do next. For example, if you want to get rid of _all of your not-yet-staged changes_, then run this command:
+But look again at the `git status` output above. It actually tells you want to do next. For example, if you want to discard _all of the not-yet-staged changes_, then run this command:
 
 ```
 $ git checkout -- .
 ```
 
-This removes all of the unstaged changes, and reverts your working directory back to the point you last staged. Or, you can also remove all of the unstaged changes _in a particular file_. For example:
+This discard all of the unstaged changes, and reverts your working directory back to the point you last staged. Or, you can also discard all of the unstaged changes _in a particular file_. For example:
 
 ```
 $ git checkout -- PrototypeCommandDriveRobot/src/org/frc4931/prototype/subsystem/DriveTrain.java
@@ -361,12 +361,12 @@ This shows that all of my changes are now staged and ready to be committed. (Of 
 When you think you've reached a point where all the code compiles and has been tested, and where the changes represent a logical set of changes (e.g., they fix a bug, they add a component, etc.), then you can commit these changes using Git:
 
 ```
-$ git commit -m "This is a description of my changes" .
+$ git commit -m "Issue-28 This is a description of my changes" .
 ```
 
 This commit is added to the history on your branch.
 
-> **It is important that the code in a commit can be compiled successfully and run on the robot. If your code is not at this point, then do not commit.**
+> **It is important that all of the code in each commit at least compile. If your code does not compile at this point, then do not commit.**
 
 ### Step 6. Rinse and repeat
 
@@ -374,7 +374,7 @@ If you need to make more changes, then repeat steps 2 and 3 until you have compl
 
 ### Step 7. Push to GitHub and create a Pull-Request
 
-So far, your changes are only on your local machine in your branch. The next step is to make them available to others by pushing your branch to your fork on GitHub, and then create a _pull-request_ to have your work merged into the official "upstream" repository on GitHub. The steps to do this are:
+So far, your changes are only on your local machine in your branch. If your last commit compiles and runs successfully on the robot, then the next step is to make them available to others by pushing your branch to your fork on GitHub, and then create a _pull-request_ to have your work merged into the official "upstream" repository on GitHub. The steps to do this are:
 
 ```
 $ git push origin {topic_branch_name}
