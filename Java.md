@@ -18,7 +18,7 @@ There are several advantages to using Java for robot control:
    1. The command line tools are extremely powerful and flexible on OS X, Unix and Linux. The Windows command line tool is very subpar, but there are Linux-like tools available; the Git Bash command line on Windows will be sufficient for our purposes. On Mac, the built-in command line app is called "Terminal".
    1. It is easy to document a series of command line steps, and it is just as easy to follow along and copy/paste the commands.
    1. Multiple commands that are commonly used can be put into a script.
-* **Apache Ant** - The FRC Java projects use Ant as a build tool, and you may need to install this in order to deploy and run the Java programs on the robot. To determine if you already have Ant installed, open a terminal and type `ant -version`. If that outputs the version of Ant, then it is already installed. If it is not installed, then [download Ant](http://ant.apache.org/bindownload.cgi) and follow the installation instructions [for Windows](http://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/) or, on OS X, first [install Homebrew](http://brew.sh), open up a terminal, and type `brew install ant`.
+* **Apache Ant** - The FRC Java projects use Ant as a build tool, and you will need to use to deploy and run the Java programs on the robot.
 
 ### Install the tools
 
@@ -27,6 +27,7 @@ There are several things that must be done one time before you can start program
 1. **Install the JDK** - If you do not yet have JDK 6 or 7 installed, download and run the [official JDK 7 platform installer](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 1. **Install Eclipse** - If you don't have Eclipse installed, download and run the latest [Eclipse Standard installer](http://www.eclipse.org/downloads/).
 1. **Install Git** - The easiest way to install Git is to follow [these instructions](https://help.github.com/articles/set-up-git).
+1. **Install Ant** - First determine if you already have Ant installed: open a terminal and type `ant -version`. If that outputs a version of Ant, then it is already installed and you can skip the rest of this step. If it is not installed, then [download Ant](http://ant.apache.org/bindownload.cgi) and follow the installation instructions [for Windows](http://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/) or, on OS X, the easiest way is to [install Homebrew](http://brew.sh), open up a terminal, and type `brew install ant`. (If you have MacPorts installed, you can install Ant with `sudo port install apache-ant`.)
 
 ### Set up Git and GitHub
 
