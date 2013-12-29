@@ -19,6 +19,7 @@ To join the team, there are a couple of steps you need to perform:
 1. If you use a calendar application that supports iCal, copy [this link to our iCal feed] (https://www.google.com/calendar/ical/frc4931%40gmail.com/public/basic.ics) and then:
  * For Outlook, follow the [instructions for subscribing](http://office.microsoft.com/en-us/outlook-help/see-your-google-calendar-in-outlook-HA104035602.aspx).
  * For Apple iCal on OS X see [this tutorial](https://support.google.com/calendar/answer/37100?hl=en) -- if you are using calendar syncing with iCloud on your Mac and iOS devices, doing this on your Mac should automatically add your calendar to your iOS devices.
+ * For iOS devices, navigate to this page in Safari and copy this link: [https://www.google.com/calendar/ical/frc4931%40gmail.com/public/basic.ics](). Then go to "Settings -> Mail, Contacts, Calendars -> Add Account", then select "Other -> Add Subscribed Calendar" and paste the link to the iCal feed. Finally, touch "Save".
  * For other applications, follow the instructions for subscribing to an "iCal" calendar feed in your application.
 
 ### Tools and applications
