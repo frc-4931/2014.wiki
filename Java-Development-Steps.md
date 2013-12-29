@@ -113,7 +113,7 @@ $ cd PrototypeCommandDriveRobot
 Then you can run `ant` with the `deploy` and `run` targets:
 
 ```
-$ ant deploy run -Dremoteaddress=10.49.31.2
+$ ant deploy run
 ```
 
 The `deploy` target has a few prerequisites, including `compile`, `jar`, and `suite` (some of which have their own prerequisites). That means that running the `deploy` target will always run `clean`, `compile`, `jar`, `suite`, and `deploy`. The `run` target actually has no prerequisites, so you can actually run it by itself.
@@ -123,7 +123,7 @@ Also, note that this is the first time we're using the "`-Dremoteaddress=10.49.3
 Here's some sample output from this `ant` command:
 
 ```
-$ ant deploy run -Dremoteaddress=10.49.31.2
+$ ant deploy run
 Buildfile: /Users/rhauch/Documents/FRC/fork-2014/PrototypeCommandDriveRobot/build.xml
 Trying to override old definition of task classloader
 
