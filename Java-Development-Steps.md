@@ -39,8 +39,6 @@ $ git pull upstream master
 
 The `checkout` command just ensures that you are on the "master" branch in your local git repository. The second command checks for recent changes in ‘upstream’ (our [official repo on GitHub.com](https://github.com/frc-4931/2014)) that your local repo has not yet seen, and pulls them into your local repository’s ‘master’ branch (the branch that the first command ensures you are currently on).
 
-Note: If you are just keeping a local copy of the Java code so you can build and deploy it to the robot, then you can stop here.
-
 ### Step 1. Optionally run latest code on the robot
 
 We try to ensure that only runnable code is merged into the 'master' branch, but before beginning some major changes you may want to verify that the code on the 'master' branch runs successfully, or even to verify that you can successfully deploy the code to the robot.
@@ -219,6 +217,9 @@ The "Entering disabled mode!" says that the robot is ready to drive, and that yo
 
 This shows that the Drive Station was used to switch the robot into disabled, then autonomous, then disabled, then teleop mode, and finally that in teleop mode the joysticks were used to drive the robot. Other kinds of messages will appear, including the "debug" and "toString" methods of some objects.
 
+_Note: If you are just keeping a local copy of the Java code so you can build and deploy it to the robot, then you can stop here. All you'll really use are Steps 0 and 1._
+
+If you want to make changes to the code, then continue with Step 2.
 
 ### Step 2. Create a topic branch
 
