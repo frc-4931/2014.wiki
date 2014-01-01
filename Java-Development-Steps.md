@@ -28,78 +28,26 @@ nothing to commit, working directory clean
 
 (You might see something other than "master" there, and that's okay. The important this is that you see "nothing to commit, working directory clean".)
 
-> If you see some changes, then you have to decide whether you're going to keep the changes (e.g., commit them) or [[discard them|Java Development Steps#get-rid-of-local-changes]].
+If you do see some staged or unstaged local changes, then you have to decide whether you're going to keep the changes (e.g., commit them) or [[discard them|Java Development Steps#get-rid-of-local-changes]].
 
-Then you can bring your local 'master' branch completely up-to-date with what has been put into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014):
+Once you do see the "`nothing to commit, working directory clean`" message, then you can bring your local 'master' branch completely up-to-date with what has been put into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014):
 
 ```
 $ git checkout master
 $ git pull upstream master
 ```
 
-The `checkout` command just ensures that you are on the "master" branch in your local git repository. The second command checks for recent changes in ‘upstream’ (the official repo on GitHub.com) that your local repo has not yet seen, and pulls them into your local repository’s ‘master’ branch (the branch that the first command ensures you are currently on).
+The `checkout` command just ensures that you are on the "master" branch in your local git repository. The second command checks for recent changes in ‘upstream’ (our [official repo on GitHub.com](https://github.com/frc-4931/2014)) that your local repo has not yet seen, and pulls them into your local repository’s ‘master’ branch (the branch that the first command ensures you are currently on).
 
 Note: If you are just keeping a local copy of the Java code so you can build and deploy it to the robot, then you can stop here.
 
-### Step 1. Create a topic branch
+### Step 1. Optionally run latest code on the robot
 
-Now you need to decide a name for your topic branch. Keep it short, and the best approach is to use the issue number. So if you are going to fix [issue #28](https://github.com/frc-4931/2014/issues/28), then use "issue-28" for the name of your topic branch. (To keep things easy, don't use spaces or punctuation marks or unusual characters in branch names. Letters, numbers, '_' and '-' are okay.) 
+We try to ensure that only runnable code is merged into the 'master' branch, but before beginning some major changes you may want to verify that the code on the 'master' branch runs successfully, or even to verify that you can successfully deploy the code to the robot.
 
-The command to create a new branch is:
+Before you can deploy _one of the robot projects_ in your current code to the robot, you must make sure that your computer is connected to the robot's bridge (e.g., "4931" for our first robot), and that your computer's IP address is "10.49.31.x", where "x" is 6 or higher. Be sure to update the [[list of IP addresses for the team|RobotConfig#ip-addresses]] to make sure that your IP address doesn't clash with anyone else's computer.
 
-```
-$ git checkout -b {new_branch_name}
-```
-
-where `{new_branch_name}` is the name of your branch. So using our example of using "issue-28" as our topic branch name, the command would be:
-
-```
-$ git checkout -b issue-28
-```
-
-At this point, your working directory (where all the Java source files are) will be on the branch named `issue-28`, and all changes will be made there.
-
-### Step 2. Make your changes
-
-In the Eclipse IDE, make the changes required to satisfy the task/issue. Save and test as required. Periodically stage your changes, which basically makes Git remember the state of your changes so you can get them back. First, see what you've changed:
-
-```
-$ git status
-```
-
-This will show you which files have been modified, and which files have been staged.
-
-As you edit and save your changes inside Eclipse, the IDE will compile the code and tell you if you have any errors. This is by far the easiest way to make changes and verify they at least compile. Once they compile, you may be ready to try deploying the code -- with your changes -- to the robot. To do this, go back to your command line and run the `ant <target> <target> ...` command.
-
-To use `ant` you _must be inside the directory of a single robot project_. For example:
-
-```
-$ cd PrototypeCommandDriveRobot
-```
-
-Then you can use the `clean` and `compile` targets with the ant command:
-
-```
-$ ant clean compile
-```
-
-The `clean` target removes all files that were generated/compiled/built from the source code, while the `compile` target runs the Java compiler to produce the generated/compiled/built files that can be deployed to the robot.
-
-BTW, `ant` is a build system that knows that some targets require other targets to be run first (aka, prerequisites). The `compile` target has the `clean` target as a prerequisite, so just running the `compile` target will automatically run `clean` then `compile`:
-
-```
-$ ant compile
-```
-
-### Step 3. Deploy your code to the robot
-
-When you code compiles and you've staged your changes, then next thing you may want to do is try the code on the robot to make sure that your changes were effective and that they didn't break anything.
-
-> Note that sometimes you may not have made all of the changes you know you want to make to address the issue, and the robot code is not yet complete or runnable. That's fine, and you can always skip Step 3 and just commit your changes (Step 4). But don't create a pull-request with changes that have not been run on the robot.
-
-To deploy _one of the robot projects_ in your current code to the robot, you'll need to make sure that your computer is connected to the robot's bridge (e.g., "4931" for our first robot), and that your computer's IP address is "10.49.31.x", where "x" is 6 or higher. (Make sure that the value of "x" does not clash with anyone else's computer that might be connected to the robot's bridge.
-
-Then make sure that you're still in the directory for the specific robot project you want to deploy:
+Then make sure that you change to the directory for the specific robot project you want to deploy:
 
 ```
 $ pwd
@@ -271,12 +219,75 @@ The "Entering disabled mode!" says that the robot is ready to drive, and that yo
 
 This shows that the Drive Station was used to switch the robot into disabled, then autonomous, then disabled, then teleop mode, and finally that in teleop mode the joysticks were used to drive the robot. Other kinds of messages will appear, including the "debug" and "toString" methods of some objects.
 
-So, to wrap up this section, if your changes didn't quite work, simply jump back up to Step 2 to correct the code, deploy it to the robot, and run the robot again. Keep repeating this process until you are happy with the changes.
+
+### Step 2. Create a topic branch
+
+Now you need to decide a name for your topic branch. Keep it short, and the best approach is to use the issue number. So if you are going to fix [issue #28](https://github.com/frc-4931/2014/issues/28), then use "issue-28" for the name of your topic branch. (To keep things easy, don't use spaces or punctuation marks or unusual characters in branch names. Letters, numbers, '_' and '-' are okay.) 
+
+The command to create a new branch is:
+
+```
+$ git checkout -b {new_branch_name}
+```
+
+where `{new_branch_name}` is the name of your branch. So using our example of using "issue-28" as our topic branch name, the command would be:
+
+```
+$ git checkout -b issue-28
+```
+
+At this point, your working directory (where all the Java source files are) will be on the branch named `issue-28`, and all changes will be made there.
+
+### Step 3. Make your changes
+
+In the Eclipse IDE, make the changes required to satisfy the task/issue. Save and test as required. Periodically stage your changes, which basically makes Git remember the state of your changes so you can get them back. First, see what you've changed:
+
+```
+$ git status
+```
+
+This will show you which files have been modified, and which files have been staged.
+
+As you edit and save your changes inside Eclipse, the IDE will compile the code and tell you if you have any errors. This is by far the easiest way to make changes and verify they at least compile. Once they compile, you may be ready to try deploying the code -- with your changes -- to the robot. To do this, go back to your command line and run the `ant <target> <target> ...` command.
+
+To use `ant` you _must be inside the directory of a single robot project_. For example:
+
+```
+$ cd PrototypeCommandDriveRobot
+```
+
+Then you can use the `clean` and `compile` targets with the ant command:
+
+```
+$ ant clean compile
+```
+
+The `clean` target removes all files that were generated/compiled/built from the source code, while the `compile` target runs the Java compiler to produce the generated/compiled/built files that can be deployed to the robot.
+
+BTW, `ant` is a build system that knows that some targets require other targets to be run first (aka, prerequisites). The `compile` target has the `clean` target as a prerequisite, so just running the `compile` target will automatically run `clean` then `compile`:
+
+```
+$ ant compile
+```
+
+### Step 4. Deploy your code to the robot
+
+When you code compiles and you've staged your changes, then next thing you may want to do is try the code on the robot to make sure that your changes were effective and that they didn't break anything.
+
+> Note that sometimes you may not have made all of the changes you know you want to make to address the issue, and the robot code is not yet complete or runnable. That's fine, and you can always skip Step 3 and just commit your changes (Step 4). But don't create a pull-request with changes that have not been run on the robot.
+
+Simply follow the steps shown in [[step 1 above|Java Development Steps#step-0-update-your-master-branch]], which basically entails running this in the project directory with your modified code:
+
+```
+$ ant deploy run
+```
+
+If your changes didn't quite work, simply jump back up to Step 2 to correct the code, deploy it to the robot, and run the robot again. Keep repeating this process until you are happy with the changes.
 
 When you are happy with your changes, the next step is to use Git to stage and commit your changes.
 
 
-### Step 4. Stage your changes
+### Step 5. Stage your changes
 
 In Git, staging files is basically putting your changes into a "holding" area that you may want to commit. You can think of staged files something like: 
 
@@ -387,7 +398,7 @@ rhauch fork-2014 $ git status
 
 This shows that all of my changes are now staged and ready to be committed. (Of course I can make still more changes, and then review, deploy/test, and stage them.
 
-### Step 5. Commit your changes
+### Step 6. Commit your changes
 
 When you think you've reached a point where all the code compiles and has been tested, and where the changes represent a logical set of changes (e.g., they fix a bug, they add a component, etc.), then you can commit these changes using Git:
 
@@ -399,11 +410,11 @@ This commit is added to the history on your branch.
 
 > **It is important that all of the code in each commit at least compile. If your code does not compile at this point, then do not commit.**
 
-### Step 6. Rinse and repeat
+### Step 7. Rinse and repeat
 
 If you need to make more changes, then repeat steps 2 and 3 until you have completed the work involved in the issue.
 
-### Step 7. Push to GitHub and create a Pull-Request
+### Step 8. Push to GitHub and create a Pull-Request
 
 So far, your changes are only on your local machine in your branch. If your last commit compiles and runs successfully on the robot, then the next step is to make them available to others by pushing your branch to your fork on GitHub, and then create a _pull-request_ to have your work merged into the official "upstream" repository on GitHub. The steps to do this are:
 
@@ -425,7 +436,7 @@ Then, use your browser to go to your fork on GitHub.com. There, you should see a
 
 One of the mentors will then be notified and will review your proposed changes, and will merge them into the `master` branch of the [FRC 4931 "2014" repository](https://github.com/frc-4931/2014)
 
-### Step 8. Wait for merging
+### Step 9. Wait for merging
 
 At this point, your changes are still in the pull-request, and only one of the mentors can merge the changes into the official "upstream" repository. Once they do, you won't receive emails or notifications that commits have been merged, but you may get an email notification that the pull-request was closed. Or, if a pull-request was for a specific issue, then you might get an email notification when that issue is closed.
 
@@ -433,7 +444,7 @@ Often you'll know somehow that the 'master' branch was changed, and you need to 
 
 However, at this point your work on this issue may be done, so you can work on something else. Typically, this will be a different issue, and you'll start again with step 0 but you'll use a different topic branch.
 
-### Step 9. Pull the changes (everyone)
+### Step 10. Pull the changes (everyone)
 
 All developers need to periodically pull all changes that have been merged into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014), and this is the same as step 1. Just be sure that you have no staged or unstaged changes in your working directory by first running `git status` on your current branch:
 
@@ -469,7 +480,7 @@ git pull From github.com:frc-4931/2014
 then that means that the 'master' branch has indeed been changed, and at some convenient point you should checkout the 'master' branch and pull the changes onto it using the commands as described above.
 
 
-### Step 10. Remove your old topic branches
+### Step 11. Remove your old topic branches
 
 After your pull-request has been merged and closed, your topic branches are no longer needed and you can remove them. First, use `git status` to make sure you're not on the topic branch. (If you are, just checkout another branch, like 'master'.) Then you can remove the local branch:
 
