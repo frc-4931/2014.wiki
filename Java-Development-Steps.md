@@ -482,3 +482,20 @@ $ git push origin :{old_branch_name}
 ```
 
 (This command seems strange, but it actually of the form `git push origin {local-branch}:{remote-branch}`, where you are pushing _nothing_ onto the remote branch. That results in Git removing the remote branch.)
+
+### Get rid of local changes
+
+If you have changes in your working directory and don't want to keep them, then you can easily discard them. First, change to the top-level of the workspace (e.g., same directory where the `sunspotfrcsdk` directory is) and look again at the changes you have:
+
+```
+$ git status
+```
+
+and verify that you want to discard them all. If so, then run the following command.
+
+```
+$ git reset --hard
+$ git clean -fd
+```
+
+The first `git reset --hard` line will remove all staged and working directory changes to files that are already known/tracked by Git. The second line removes all new files that Git is not yet tracking.
