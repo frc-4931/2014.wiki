@@ -28,7 +28,7 @@ nothing to commit, working directory clean
 
 (You might see something other than "master" there, and that's okay. The important this is that you see "nothing to commit, working directory clean".)
 
-> If you see some changes, then you have to decide whether you're going to keep the changes (e.g., commit them) or [discard them](#get-rid-of-local-changes).
+> If you see some changes, then you have to decide whether you're going to keep the changes (e.g., commit them) or [[discard them|Java Development Steps#get-rid-of-local-changes]].
 
 Then you can bring your local 'master' branch completely up-to-date with what has been put into the [official FRC 4931 "2014" repository](https://github.com/frc-4931/2014):
 
