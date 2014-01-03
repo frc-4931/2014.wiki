@@ -1,16 +1,5 @@
 This page documents some of the things that we have to do following kickoff. Some of these may only apply to rookie teams.
 
-## Kit of Parts inventory
-
-After receiving and checking all items in your Kickoff Kit, determine whether there are parts are missing or damaged. If so, use the [FIRST "Replacement Parts Request" system](http://www.usfirst.org/roboticsprograms/frc/kit-of-parts-replacement-parts-process). 
-*_IMPORTANT: This is a time limited, one-time only opportunity to submit your Replacement Parts Request. All Replacement Parts Request must be received by 12 pm (noon) ET on Friday, 1/10/14._* 
-
-## Game analysis and question
-
-The official game and season information is available [here](http://www.usfirst.org/roboticsprograms/frc/game-and-season-info).
-
-If we have questions, ask them on the [official Q&A site](https://frc-qa.usfirst.org/Questions.php) (login info for the team is in [TIMS](https://my.usfirst.org/frc/tims/site.lasso)). One individual from each team should be assigned as the team's rules expert, and this person should submit all questions.
-
 ## Set up the Wireless Bridge
 
 The wireless bridge from the Kit of Parts needs to be [setup and configured](http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-for-home-use). _Question: How to do this with multiple robots in the lab? I think we pick different wireless network names (SSIDs) for the different robots._
