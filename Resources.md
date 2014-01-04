@@ -29,6 +29,7 @@ We've accumulated some good online resources from [FIRST](http://www.usfirst.org
  * [Robot design](http://www.simbotics.org/resources/robot-design) and [mobility](http://www.simbotics.org/resources/mobility)
  * [Team management](http://www.simbotics.org/resources/team-management) tips
 * [Rookie Advice (PDF)](https://github.com/frc-4931/files/blob/master/Rookie%20Advice.pdf?raw=true) generated from [original (ODP)](http://www.chiefdelphi.com/media/papers/download/2851)
+* [FRC Designs](http://frcdesigns.com/members/) - a database of past FRC team robot designs, with videos, images, and CAD models.
 * [8020 Aluminum (PDF)](https://github.com/frc-4931/files/blob/master/8020%20Aluminum.pdf?raw=true)
 * [NI RoCK with 2013 C-Base Chassis (am-2289)](http://www.andymark.com/product-p/am-2289.htm) from AndyMark
 
