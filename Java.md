@@ -54,7 +54,7 @@ We've already set up the shared _**upstream**_ repository at https://github.com/
   Next we have to do a little housekeeping. Again, run each of these commands one-by-one, exactly as they are written:
 
   ```
-     $ git branch --set-upstream master upstream/master
+     $ git branch --set-upstream-to=upstream/master master
      $ git pull upstream master
      $ git status
   ```
