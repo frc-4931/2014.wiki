@@ -13,6 +13,7 @@ We've accumulated some good online resources from [FIRST](http://www.usfirst.org
 ### Software
 * [NI FRC 2014 Software](http://www.ni.com/download/labview-for-frc-14.0/4515/en/) includes the LabVIEW 2013 Professional Development System, FRC tools, the driver station support software, and NI Vision Development Module 2013. All components require you to download software updates after kickoff. Visit the ni.com/frc for more information about the software updates after kickoff. (The 2013 FRC software came on CDs, but it looks like for 2014 they are providing the same software via download.)
 * [[Software for Java development|Java]] including Git, Eclipse, JDK, and Ant.
+* We share important files (invoices, MSDS, etc.) via Dropbox. See [[our Dropbox page|Dropbox]] for more information.
 
 ### iOS Apps
 * [FIRST Manual](https://itunes.apple.com/us/app/frc-manual/id488793605?mt=8) - The official rules
