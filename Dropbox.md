@@ -6,13 +6,17 @@ We encourage any of our students, mentors, and parents to sign up to see these s
 
 ### Setting it up
 
-The first step is to send an email to "frc4931 at gmail dot com" to request an invitation, and please include your full name. We'll send you an invitation for Dropbox (we get an extra 500MB of free storage, up to 16GB, with every person that signs up from our invitation) and a second invitation to see the team's files.
+Everyone will use their own free Dropbox account to share the team's files. 
 
-After signing up, Dropbox will encourage you to download their software. We recommend that you do this, because their software really makes it easy to use Dropbox from your own device's operating system. For example, Dropbox will create a "Dropbox" folder on your file system that automatically synchronizes with your Dropbox account. Just use your computer's operating system to view, copy/paste, or move files into the "Dropbox" folder or any folder underneath it. That's it! 
+The first step is to send an email to "frc4931 at gmail dot com" with your name. We'll then send you an invitation for Dropbox (we get an extra 500MB of free storage with every person that signs up using our invitation!) and a second invitation to see the team's files.
 
-When you then accept the invitation to share our team's files, your "Dropbox" folder will contain a folder called "FRC4931", and that folder will be our team's area. At this time, it contains a folder for each year, and under that folders for the different categories of files.
+Follow the link in the email from Dropbox and just complete the signup process. Dropbox is free, but they'll offer some paid upgrades -- you only need the free option. 
 
-You can install the Dropbox software on other devices, and once you log in they all see the same stuff. And you can even [log into your Dropbox account](https://dropbox.com/Home) to see all your files and folders in your web browser.
+After signing up, Dropbox will encourage you to download their software. We recommend that you do this, because their software really makes it easy to use Dropbox from your own device's operating system. Once you install the software, Dropbox will create a "Dropbox" folder on your file system (the exact location is specific to your operating system) that automatically synchronizes with your Dropbox account. Just then just use your computer's operating system to view, copy/paste, or move files into the "Dropbox" folder or any folder underneath it. That's it! 
+
+When you click on the link in the second invitation email to share our team's files, your "Dropbox" folder will automatically contain a folder called "FRC4931", and that folder will be our team's area. If you don't see this, 
+
+You can install the Dropbox software on other devices, and once you log in they all see the same stuff. And you can even [log into your Dropbox account](https://dropbox.com/Home) in a web browser and see all your files and folders.
 
 ### Our shared files
 
