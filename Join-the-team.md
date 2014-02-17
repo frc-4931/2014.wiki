@@ -12,7 +12,7 @@ We use a couple of online services:
 
 To join the team, there are a couple of steps you need to perform:
 
-1. Officially join the team by going to the [official FIRST Robotics Competition site](https://my.usfirst.org/frc/tims/site.lasso), creating a student account, and joining team 4931.
+1. Officially join the team by going to the [FRC Student TIMS website](https://my.usfirst.org/stims/site.lasso), creating a student account, and joining team 4931. (Mentors should instead go to the [FRC TIMS website](https://my.usfirst.org/frc/tims/site.lasso).)
 1. Fill out the paperwork for the Edwardsville Robotics club; see one of the mentors to get the paperwork. 
 1. If you're not yet a member of our [Google Group](https://groups.google.com/forum/#!forum/frc-4931-info), please send an email to `frc4931 at gmail.com` and requesting an invitation. Please include in that email your full name and your parents' names. (Also, please encourage one of your parents to sign up, too, so they know what's going on with the group.)
 1. Create a free account on [GitHub.com](), and then email `frc4931 at gmail.com` and tell us what your GitHub username is so we can give you access to our pages. Then go to https://github.com/frc-4931/2014/ and look for the "Watch" or "Unwatch" pull-down button near the upper left corner of the page; click that and choose "Watching" to receive emails about all the changes on our GitHub site or "Not Watching" to only receive emails for discussions in which you are participating or are @ mentioned.
