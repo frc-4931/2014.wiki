@@ -513,3 +513,40 @@ $ git clean -fd
 ```
 
 The first `git reset --hard` line will remove all staged and working directory changes to files that are already known/tracked by Git. The second line removes all new files that Git is not yet tracking.
+
+### Tagging
+
+Git maintains a complete history of all the changes we made to our code, and at any time we can see those changes or go back to the codebase at one of those points in time. You can see the complete history by using:
+
+```
+$ git log
+```
+
+On important milestones, we want to associate a tag with a specific commit so that it's easier to find later on without having to look through the history. For example, we probably want to easily remember the state of the code that was last tested with the competition robot before it was *bagged and tagged*; any changes after that (but before we get the robot in the pit during competition events) we know have not been tested with the actual robot.
+
+To see a list of the available tags, be sure to fetch them from GitHub and then list them:
+
+```
+$ git fetch --tags
+$ git tag
+```
+
+There are multiple ways to create a tag. The easiest is to tag the latest commit (e.g., HEAD):
+
+```
+$ git checkout master
+$ git status         # make sure there are no changes
+$ git tag -a <tag-name> -m '<message>'
+```
+
+This creates a local tag called `<tag-name>` with the given message (similar to a commit message). For example:
+
+```
+$ git tag -a 2014-bag-and-tag -m 'The robot codebase on the evening of Bag and Tag, February 18, 2014'
+```
+
+Then we need to push the local tag out to the repository on GitHub:
+
+```
+$ git push origin 2014-bag-and-tag
+```
