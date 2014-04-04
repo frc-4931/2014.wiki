@@ -11,4 +11,4 @@
 * [[Robot parts|RobotParts]]
 * [[Kickoff]]
 * [[Other 2014 robots|2014-Robots]]
-* [[Competition Lessons Learned|Lessons Learned]]
+* [[Lessons Learned|Competition Lessons Learned]]
