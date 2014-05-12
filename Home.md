@@ -8,9 +8,9 @@ Our team is brand new and the first in the Edwardsville area, and we’re just g
 Designing and building robots is what we do, but there is a lot more to it. We consider our team to be like a technology startup, so in addition to students interested in **_engineering_** we also need students with interests in **_business, accounting/finance, fundraising, graphic design, websites, social media outreach, marketing and brand development, administration,_** and several other areas.
 
 ## Interested?
-We really hope to grow our team and to get as many students participating as we can, so any Edwardsville area high school student is welcome! It's never too late to join, either!
+We really hope to grow our team and to get as many students participating as we can, so any Edwardsville area high school student is welcome! It's never too late to join, either! 
 
-If you are interested, please contact us via email at [frc4931@gmail.com](mailto:frc4931@gmail.com) or DM us on Twitter ([@frc4931](http://twitter.com/frc4931)).
+If you are interested, please contact us via email at [frc4931@gmail.com](mailto:frc4931@gmail.com) or DM us on Twitter ([@frc4931](http://twitter.com/frc4931)). Then students and mentors should see our [[Join the team]] page for details about signing up for the difference online services we use; there's a bit more succinct [[For parents]] page.
 
 ## Area residents and businesses can help, too
 We’re also looking for local residents and businesses to assist our students with grants, in-kind support, and donations of money, tools and equipment. We hope to receive our official non-profit (501c) status soon so we can begin our fundraising efforts.
