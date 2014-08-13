@@ -20,7 +20,7 @@ We've accumulated some good online resources from [FIRST](http://www.usfirst.org
 * [SimPhone](http://www.simbotics.org/resources/app) - from Team 1114 with tutorials, videos, tips, etc.
 
 ### Robotics Theory and Models
-* ["Introduction to Robotics"](http://see.stanford.edu/see/lecturelist.aspx?coll=86cc8662-f6e4-43c3-a1be-b30d1d179743], Stanford Engineering Everywhere (SEE), Stanford University School of Engineering, 2008. Great videos that provide an introduction to the kinds of engineering required for humanoid robots, which are far more complicated than FRC robots but which still have the same fundamentals. This is an especially good intro for thinking about what's required in controlling even just a simple arm.
+* ["Introduction to Robotics"](http://see.stanford.edu/see/lecturelist.aspx?coll=86cc8662-f6e4-43c3-a1be-b30d1d179743), Stanford Engineering Everywhere (SEE), Stanford University School of Engineering, 2008. Great videos that provide an introduction to the kinds of engineering required for humanoid robots, which are far more complicated than FRC robots but which still have the same fundamentals. This is an especially good intro for thinking about what's required in controlling even just a simple arm.
 
 ### Fundraising
 * [FIRST Fundraising Toolkit](http://www.usfirst.org/roboticsprograms/first-fundraising-toolkit)
