@@ -1,0 +1,20 @@
+We're accumulating some links to other team's designs for custom chassis.
+
+* [Omni vs Mecanum](http://www.chiefdelphi.com/forums/showpost.php?p=1366509&postcount=19)
+* [King Robotics team's resource page](http://www.mhthompson.com/KingsRobotics/FRC/links.php) *excellent*
+
+West Cost Drive (WCD)
+
+* [Team 48's 2011 Robot](http://www.chiefdelphi.com/media/photos/36507)
+* [What is WCD?](http://www.chiefdelphi.com/forums/showthread.php?t=94288) has lots of links to pictures, including this very nice looking [FRC 27 on Super Light Chassis](http://www.team221.com/upload/314-rushbot_2011_chassis.JPG)
+* [Team 254 photos](http://www.team254.com/photos/) including [2010 build season](http://www.team254.com/photos/72157634871759729)
+* [6-wheel discussion thread](http://www.chiefdelphi.com/forums/showthread.php?t=79685)
+* [West Coast Drive Bearing Blocks](http://www.vexrobotics.com/bearingblocks-g.html)
+* [Versa Chassis discussion](http://www.chiefdelphi.com/forums/showthread.php?t=123281) *great pics* and discussion of gearboxes
+* [6 vs 8 wheel WCD](http://www.chiefdelphi.com/forums/showthread.php?t=106243)
+* [Another 6 vs 8 wheel discussion](http://www.chiefdelphi.com/forums/showthread.php?t=88272&highlight=6wd+vs+8wd)
+
+Not-quite West Coast Drives
+
+* [FRC 1771 East (West) Coast 8wd drivetrain](http://www.chiefdelphi.com/media/photos/32121)
+* [Team 1986 Titanium 2014 design video](http://www.youtube.com/watch?v=nHaeExOJ0Og&index=2&list=FL_wDTrFGJ0LJlXiNAwqUlCg)
