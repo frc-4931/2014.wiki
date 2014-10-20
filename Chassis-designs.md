@@ -1,5 +1,6 @@
 We're accumulating some links to other team's designs for custom chassis.
 
+* [Chassis, gearing, wheel discussion (2014)](http://www.chiefdelphi.com/forums/showthread.php?p=1366847) *excellent*
 * [Omni vs Mecanum](http://www.chiefdelphi.com/forums/showpost.php?p=1366509&postcount=19)
 * [King Robotics team's resource page](http://www.mhthompson.com/KingsRobotics/FRC/links.php) *excellent*
 
@@ -18,3 +19,7 @@ Not-quite West Coast Drives
 
 * [FRC 1771 East (West) Coast 8wd drivetrain](http://www.chiefdelphi.com/media/photos/32121)
 * [Team 1986 Titanium 2014 design video](http://www.youtube.com/watch?v=nHaeExOJ0Og&index=2&list=FL_wDTrFGJ0LJlXiNAwqUlCg)
+
+Gearboxes
+
+* [JVN's Gearing Spreadsheet](http://www.chiefdelphi.com/media/papers/2755)
