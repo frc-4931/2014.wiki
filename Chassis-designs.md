@@ -1,5 +1,9 @@
 We're accumulating some links to other team's designs for custom chassis.
 
+2015 Kit Chassis
+* [2015 Chassis Opt-out information](http://www.usfirst.org/roboticsprograms/frc/blog-KOP-Drive-System-Opt-Out-2015) - includes a discussion about some ways that it will vary from the [2014 chassis design and parts](http://www.usfirst.org/sites/default/files/uploadedImages/Robotics_Programs/FRC/Game_and_Season__Info/2014/AM14U_2014.1.4.pdf)
+
+General discussions
 * [Chassis, gearing, wheel discussion (2014)](http://www.chiefdelphi.com/forums/showthread.php?p=1366847) *excellent*
 * [Omni vs Mecanum](http://www.chiefdelphi.com/forums/showpost.php?p=1366509&postcount=19)
 * [King Robotics team's resource page](http://www.mhthompson.com/KingsRobotics/FRC/links.php) *excellent*
