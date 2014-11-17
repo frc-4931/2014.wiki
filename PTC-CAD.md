@@ -36,7 +36,7 @@ WindChill makes it possible for every developer on the project to have a complet
 
 TBS - WindChill setup.
 
-## Develop the Java projects
+## Develop the CAD projects
 
 Once all of this setup work has been done, it should not have to be done again. That means that from now on, you can edit and design the team's CAD files on your computer.
 
