@@ -3,14 +3,14 @@ Designing the mechanical systems for the robot can be done in several Computer-A
 ## Advantages
 There are several advantages to using PTC CAD for robot design:
 
-* A CAD model allows the designers to see what clearances & how well parts fit (or don't) BEFORE items are purchased or material is cut.
+* A CAD model allows the designers to see clearances & how well parts fit (or don't) BEFORE items are purchased or material is cut.
 * The team can get a Bill-of-Materials (BOM) automatically from the program.  This makes it easy to place orders and report to the hardware inspectors at competition.
-* Mass properties of the robot can be calculated beforehand, things like weight, inertia, etc., before the robot is built.  If the robot is heavy for example, the designers will know earlier - allowing them to refine the design (and avoid wasted parts & materials).
+* Mass properties of the robot can be calculated, things like weight, inertia, etc., before the robot is built.  If the robot is heavy for example, the designers will know earlier - allowing them to refine the design (and avoid wasted parts & materials).
 * Multiple developers can collaborate on a single robot, especially when the code is stored on WindChill. This is standard practice for the CAD industry. Anyone can see who changed what parts, see the entire history of all part updates, and keep library parts in a central location.
 
 ## Tools
 
-* **PTC Creo** - PTC Creo is the program necessary to create CAD files. This is different than the PTC View, which is often installed on a computer to view CAD files created by someone else.
+* **PTC Creo** - PTC Creo is the program necessary to create CAD files. An Educational license of Creo is available to all FIRST teams.
 * **PTC Simulate** - TBS.
 * **PTC Direct** - TBS.
 * **PTC MathCAD** - TBS.
