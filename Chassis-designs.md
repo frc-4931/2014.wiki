@@ -10,6 +10,7 @@ General discussions
 
 West Cost Drive (WCD)
 
+* [Assembly instructions](http://www.chiefdelphi.com/forums/showthread.php?t=123281)
 * [Team 48's 2011 Robot](http://www.chiefdelphi.com/media/photos/36507)
 * [What is WCD?](http://www.chiefdelphi.com/forums/showthread.php?t=94288) has lots of links to pictures, including this very nice looking [FRC 27 on Super Light Chassis](http://www.team221.com/upload/314-rushbot_2011_chassis.JPG)
 * [Team 254 photos](http://www.team254.com/photos/) including [2010 build season](http://www.team254.com/photos/72157634871759729)
