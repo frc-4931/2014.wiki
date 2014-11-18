@@ -20,7 +20,7 @@ There are several advantages to using PTC CAD for robot design:
 
 There are several things that must be done one time before you can start CAD'ing on your own computer. You will likely need to install all of these.
 
-1. **Install PTC Creo** - TBS.
+1. **Install PTC Creo** - Start by going to http://www.ptc.com/communities/academic-program/k12/students/first.   Select the "Software" button at the bottom of the page, the "Download PTC Creo Student Edition" button on the next page, and then the right option (mentors should use "I am a K-12 Educator").  Sign in and you should get an email from PTC with the location of the installation files.  Follow those instructions to download PTC and create an install DVD (you can also borrow one of the team DVD's).  
 2. **Install WindChill** - TBS.
 3. **Install MathCAD** - TBS.
 
