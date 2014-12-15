@@ -17,7 +17,7 @@ Our team is a rookie team, so there is a lot to learn even before the competitio
 
 Starting January 3, 2015, we'll meet regularly in the [Jay Hoffman Center building at the N.O. Nelson Campus](https://www.google.com/maps/place/Jay+Hoffman+Center,+600+Troy+Rd,+Edwardsville,+IL+62025/data=!4m2!3m1!1s0x8875f9c415477b65:0xc22202dac4fa9bbe?sa=X&ei=EQOPVJqUL8GdyAS93ICYDA&ved=0CGUQ8gEwCg) in Edwardsville. It's part of the [Lewis and Clark Community College](http://www.lc.edu), and we've created a partnership with Lewis and Clark's [Corporate and Community Learning (CCL)](http://www.lc.edu/CCL/). We meet in building N4.
 
-![Map of the N.O. Nelson Campus in Edwardsville, IL](https://www.dropbox.com/s/i4t5fq5bohhirra/NONelsonCampus.png?dl=0)
+![Map of the N.O. Nelson Campus in Edwardsville, IL](http://evilletech.com/wp-content/uploads/NONelsonCampus-Team4931.png)
 
 #### Google Groups
 The team uses Google Groups to communicate with students, mentors and parents. We try to keep the volume down, but sometimes there’s a lot to discuss. Only members can read or post; we may consider opening it up more in the future.
