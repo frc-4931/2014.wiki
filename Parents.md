@@ -15,7 +15,9 @@ One way we try to achieve this is by creating an environment very much like a te
 #### Meetings
 Our team is a rookie team, so there is a lot to learn even before the competition season starts. We try to meet at least once a week (currently Wednesday evenings) to bring the students together to work on their tasks. When possible, we also meet at other times convenient for most of the team.
 
-We don't yet have a regular build site, but St. John's United Methodist Church has been gracious to give us a temporary home. We do have to pack everything up at the end of each meeting, so we're working hard to find a more regular facility where we can leave our equipment and also cut wood and metal. We have some leads, but nothing is certain. If you have any ideas, please let one of the mentors know!
+Starting January 3, 2015, we'll meet regularly in the [Jay Hoffman Center building at the N.O. Nelson Campus](https://www.google.com/maps/place/Jay+Hoffman+Center,+600+Troy+Rd,+Edwardsville,+IL+62025/data=!4m2!3m1!1s0x8875f9c415477b65:0xc22202dac4fa9bbe?sa=X&ei=EQOPVJqUL8GdyAS93ICYDA&ved=0CGUQ8gEwCg) in Edwardsville. It's part of the [Lewis and Clark Community College](http://www.lc.edu), and we've created a partnership with Lewis and Clark's [Corporate and Community Learning (CCL)](http://www.lc.edu/CCL/). We meet in building N4.
+
+![Map of the N.O. Nelson Campus in Edwardsville, IL](https://www.dropbox.com/s/i4t5fq5bohhirra/NONelsonCampus.png?dl=0)
 
 #### Google Groups
 The team uses Google Groups to communicate with students, mentors and parents. We try to keep the volume down, but sometimes there’s a lot to discuss. Only members can read or post; we may consider opening it up more in the future.
@@ -23,9 +25,6 @@ The team uses Google Groups to communicate with students, mentors and parents. W
 We would like your student and at least one parent of every student to be a member of the Google Group so that they are aware of the meetings and other activities. You can ask for an invitation by sending an emailing with your name(s), address and student's name to `frc4931 at gmail.com`.
 
 When you accept the invitation, you should get to choose whether you want to receive all email or a daily digest. Otherwise, it's just like using email. Anyone in the group can send an email to [frc-4931-info@googlegroups.com](mailto:frc-4931-info@googlegroups.com), and the message will be sent to all group members. To reply to someone else's message, simply "reply" or "reply-all" via email and include your response.
-
-#### GitHub
-You’ll also hear us talk about GitHub. That’s a site we use for managing all the technical details, including [tasks](https://github.com/frc-4931/2014/issues), [code](https://github.com/frc-4931/2014), [documentation](https://github.com/frc-4931/2014/wiki), etc. Parents are very welcome to monitor it or occasionally [browse our area](https://github.com/frc-4931/2014), but most do not since it is has a lot of details.
 
 #### Google Calendar
 The team has a public shared calendar, and we try to keep that up-to-date with all meetings and events. You can [view it online](https://www.google.com/calendar/embed?src=frc4931%40gmail.com&ctz=America/Chicago) or add it to your calendar application that supports iCal by copying this link to our iCal feed:
@@ -38,4 +37,7 @@ and then:
  * For iOS devices, navigate to this page in Safari and copy the above ".ics" link. Then go to "Settings -> Mail, Contacts, Calendars -> Add Account", then select "Other -> Add Subscribed Calendar" and paste the link to the iCal feed. Finally, touch "Save".
  * For other applications, follow the instructions for subscribing to an "iCal" calendar feed in your application.
 
-BTW, we don't set a reminder on any of the events. We can revisit that decision if most people would prefer a reminder of some kind.
+BTW, we don't set a reminder on any of the events since that seems too invasive. We can revisit that decision if most people would prefer a reminder of some kind.
+
+#### GitHub
+You’ll also hear us talk about GitHub. That’s a site we use for managing all the technical details, including [tasks](https://github.com/frc-4931/2014/issues), [code](https://github.com/frc-4931/2014), [documentation](https://github.com/frc-4931/2014/wiki), etc. Parents are very welcome to monitor it or occasionally [browse our area](https://github.com/frc-4931/2014), but most do not since it is has a lot of details.
