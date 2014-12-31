@@ -22,10 +22,8 @@ Educational licenses for ALL these products are available to FIRST teams.
 There are several things that must be done one time before you can start CAD'ing on your own Windows computer. You will likely need to install all of these.  NOTE: If you are using Mac OS or Linux, you'll have to run this in a Windows emulator as these are Windows only tools right now.
 
 1. **Install PTC Creo** - Start by going to http://www.ptc.com/communities/academic-program/products/free-software.  Select the right option (mentors should use "I am a K-12 Educator"), then register or sign in and you should get an email from PTC with the location of the installation files.  Follow those instructions to download PTC and create an install DVD (you can also borrow one of the team DVD's).  
-2. **Install WindChill** - There is no installation for WindChill as it is simply a browser & Creo plug-in.  You will first need access to our team project, so you will need to contact a team mentor for an invitation.  Once you get that, you simply "Join" the project (you will have to create a PTC.com account if you haven't already).  There are then two ways to access WindChill: 
-**For Creo users**, WindChill is integrated right in.  To set it up, start Creo Parametric and select File->Manage Session->Server Management.  Now select Server->Register New Server in the dialog box that appears.  It will ask you for a Name and Location.  Type "Team Project" for name and <https://academic.ptc.com/Windchill> for the location.  Hit the "Check..." button.  If all is good, you'll be asked for your PTC.com login.  Do that, hit ok, and then wait for "Team Project" to appear in the Server List.  Click on it and you'll see a list of workspaces show below (most folks will just have one).  Right-click on the one you want and select "Activate & Set Primary".  This will make the workspace active and show it in your Creo folders list.  You're set! 
-**For non-Creo users** (or quick browsing of parts), simply type <https://academic.ptc.com/Windchill> in your web browswer.  You will be asked for your password and then will see the team workspace.
-3. **Install MathCAD** - TBS.
+2. **Install WindChill** - There is no installation for WindChill as it is simply a browser & Creo plug-in.  You will first need access to our team project, so you will need to contact a team mentor for an invitation.  Once you get that, you simply "Join" the project (you will have to create a PTC.com account if you haven't already).  
+3. **Install MathCAD** - MathCAD is part of the Creo 3.0 installation image, so you can install it at the same time as Creo by checking the box during the installation process.
 
 ### Set up Creo
 
@@ -48,8 +46,17 @@ There are two links we've used: How to Model Almost Anything (HTMAA), and the Pr
 
 ### Set up WindChill
 
-WindChill makes it possible for every developer on the project to have a complete copy of the CAD files and part libraries (including their revision history). WindChill makes it easy for these developers to share their changes and to merge all those changes into the shared _**Libary**_ repository on WindChill. Unfortunately, that means there are a lot of moving parts (and learning to do). Fortunately, once it's set up you can focus on your own steps, which aren't too bad at all.
+WindChill makes it possible for every developer on the project to have a complete copy of the CAD files and part libraries (including their revision history). WindChill makes it easy for these developers to share their changes and to merge all those changes into the shared _**Libary**_ repository on WindChill. 
 
+There are then two ways to access WindChill: 
+* **For Creo users**, WindChill is integrated right in to Creo Parametric.  Start Creo Parametric and:
+...
+   select File -> Manage Session -> Server Management
+   select Server -> Register New Server in the dialog box that appears
+   Type "Team Project" for Name and <https://academic.ptc.com/Windchill> for the Location.
+...
+Hit the "Check..." button.  If all is good, you'll be asked for your PTC.com login.  Do that, hit ok, and then wait for "Team Project" to appear in the Server List.  Click on it and you'll see a list of workspaces show below (most folks will just have one).  Right-click on the one you want and select "Activate & Set Primary".  This will make the workspace active and show it in your Creo folders list.  You're set! 
+**For non-Creo users** (or quick browsing of parts), simply type <https://academic.ptc.com/Windchill> in your web browswer.  You will be asked for your password and then will see the team workspace.
 TBS - WindChill setup.
 
 ## Develop the CAD projects
