@@ -21,6 +21,8 @@ Existing parts come in many different formats.  These may be program-specific li
 ###Renaming and Preparing for WindChill
 Now that your new part is in Creo, simply save it and that will start the WindChill process (provided you've connected to the WindChill workspace as in the setup instructions - https://github.com/frc-4931/2014/wiki/PTC-CAD).  Close the part and navigate to the main Creo screen.
 
+_NOTE: Parts **cannot** be renamed once they exist in WindChill.  So make very sure that you complete the rename process properly.  Otherwise you'll have to delete the part and start over.  Also note that deleting a part doesn't completely remove it from WindChill, so you'll have to come up with a new filename as well._
+
 Select "Workspace" from the Common Folders on the left side of the screen.  You'll see our parts database on the right side in a WindChill browser window.  Your new part(s) will be shown with blue +'s and red asterisks in first few columns.  You may need to scroll to the bottom of the list to see them (or click on the second/third column header to re-sort the list by old/new parts).  There may be more than one part shown if you've loaded an assembly of parts - each part in the assembly will also be listed.
 
 The first thing we need to do is make sure we have good part descriptions & filenames.  We need to be able to find the parts easily via searches (the description) and get a good part number for the Bill of Materials (BOM) and ordering.  First, select the checkbox at the start of each row containing a **part**.  Do not do assemblies yet - WindChill won't let you rename parts and assemblies at the same time.  Go up to the File Menu in WindChill (not Creo) and select Rename.
