@@ -27,15 +27,23 @@ There are several things that must be done one time before you can start CAD'ing
 
 ### Set up Creo
 
-First, determine where you are going to keep your library parts and robot designs.  Library parts are usually stored separately from the robot design since they are common, stock parts we buy directly from vendors like McMaster Carr or AndyMark.  The robot design is where you assemble custom parts and library parts into a "assembly" that represents some or all parts of the robot.
+If you have not already, first follow the instructions in the "Configure for Schools" pdf to have Creo default to the right units and drawing types:
+* http:apps.ptc.com/schools/references/config_creo_schools.pdf
 
-Let's say you store your CAD work in a directory called "C:\CAD".  You would probably keep library files in something like "C:\CAD\Library" and C:\CAD\201x Robot" for the robot files.  Right now we're storing our part Libraries on DropBox at \FRC4931-2014\2015\CAD.  Pull the zip file down and put the contents in your Library 
-folder.  
+The next steps depend on whether you are using the team workspace in WindChill, your local hard drive, or both.  
 
-Now, look in the Library directory for a file named "search.pro".  Open that file with a basic text editor (like Notepad) and change all of the "S:\Creo" portions of the paths to whatever path you used for your "Library".  All the rest of each line should stay the same -- this file tells Creo how to find common library parts used on multiple projects.  Example:
-  "S:\Creo\Library\MiscHW"   becomes   "C:\CAD\Library\MiscHW" or similar.
+**Creo/Windchill Integration** To connect Creo to WindChill, see the WindChill Setup below. 
 
-Launch Creo, but don't load any files yet.  Instead select File->Options->Configuration Editor.  Press the Add button and type "search_path_file" in the Option Name box.  Select Browse and navigate to the search.pro file you edited.  Select Ok to close the browse window, then Ok again to close the Add dialog.  When you hit Ok in the Configuration Editor, it'll ask if you want to save the current configuration.  Say yes.  You can store it in your main CAD folder or project file.  Later we may have to tweak this, but this works for now.
+**Local Creo File Storage**  First, determine where you are going to keep your library parts and designs.  Library parts are usually stored separately from the designs since they are common, stock parts you buy directly from vendors like McMaster Carr or AndyMark.  A design is where you assemble custom parts and library parts into a "assembly" that represents some or all parts of a product (e.g., a robot).
+
+Let's say you store your CAD work in a directory called "C:\CAD".  You would probably keep library files in something like "C:\CAD\Library" and C:\CAD\201x_Robot" for the robot files.  Creo must know about EVERY folder that has parts or designs in it so it can find them.  It does not automatically include subfolders.  
+
+So, look in the Library directory for a file named .  Create a text file with a basic text editor (like Notepad) and add a line for each folder you have CAD files in (and want Creo to find).  Save the file in your CAD or Library directory as "search.pro".  For our example, there would be at least three lines in the file:
+  * "C:\CAD"
+  * "C:\CAD\Library"
+  * "C"\CAD\2015_Robot"
+
+Launch Creo, but don't load any files yet.  Instead select File->Options->Configuration Editor.  Press the Add button and type "search_path_file" in the Option Name box.  Select Browse and navigate to the search.pro file you created.  Select OK to close the browse window, then OK again to close the Add dialog.  When you hit OK in the Configuration Editor, it'll ask if you want to save the current configuration.  Say yes.  You can store it in your main CAD folder or project file.  Later we may have to tweak this, but this works for now.
 
 ### Creo Training
 
@@ -63,13 +71,3 @@ TBS - WindChill setup.
 Once all of this setup work has been done, it should not have to be done again. That means that from now on, you can edit and design the team's CAD files on your computer.
 
 At any given time, you should only be working on a single project. All the CAD projects are independent of each other, and represent different designs. Current projects are often prototypes, and we'll probably create a single project for each specific robot that Team 4931 builds. That project can evolve as the robot evolves.  We can even take completed, working designs and turn them into "libraries" for use on later robots!
-
-Create new parts and assemblies in your project folder and use common parts from the Library folder as much as possible.
-
-> Remember that we can always "go back in time" (verify - true with WindChill?).
-
-Let's look at the `DriveTrain` project. This prototype project...
-
-### Making changes
-
-See the WindChill? page for step-by-step instructions to modify the parts/drawings and publish your changes.
