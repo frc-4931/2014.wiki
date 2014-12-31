@@ -21,7 +21,7 @@ Educational licenses for ALL these products are available to FIRST teams.
 
 There are several things that must be done one time before you can start CAD'ing on your own Windows computer. You will likely need to install all of these.  NOTE: If you are using Mac OS or Linux, you'll have to run this in a Windows emulator as these are Windows only tools right now.
 
-1. **Install PTC Creo** - Start by going to http://www.ptc.com/communities/academic-program/products/free-software.  Select the right option (mentors should use "I am a K-12 Educator"), then register or sign in and you should get an email from PTC with the location of the installation files.  Follow those instructions to download PTC and create an install DVD (you can also borrow one of the team DVD's).  
+1. **Install PTC Creo** - Start by going to http://www.ptc.com/communities/academic-program/products/free-software.  Select the right option (mentors should use "I am a K-12 Educator"), then register or sign in and you should get an email from PTC with the location of the installation files.  Follow those instructions to download PTC Creo v3.0 and create an install DVD (you can also borrow one of the team DVD's).  
 2. **Install WindChill** - There is no installation for WindChill as it is simply a browser & Creo plug-in.  You will first need access to our team project, so you will need to contact a team mentor for an invitation.  Once you get that, you simply "Join" the project (you will have to create a PTC.com account if you haven't already).  
 3. **Install MathCAD** - MathCAD is part of the Creo 3.0 installation image, so you can install it at the same time as Creo by checking the box during the installation process.
 
