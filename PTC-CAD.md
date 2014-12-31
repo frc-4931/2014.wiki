@@ -57,7 +57,7 @@ There are two links we've used: **How to Model Almost Anything (HTMAA)**, and th
 WindChill makes it possible for every developer on the project to have a complete copy of the CAD files and part libraries (including their revision history). WindChill makes it easy for these developers to share their changes and to merge all those changes into the shared _**Libary**_ repository on WindChill. 
 
 There are then two ways to access WindChill: 
-* **For Creo users**, WindChill is integrated right in to Creo Parametric.  Start Creo Parametric and:
+**For Creo users**, WindChill is integrated right in to Creo Parametric.  Start Creo Parametric and:
    * select File -> Manage Session -> Server Management
    * select Server -> Register New Server in the dialog box that appears
    * Type "Team Project" for Name (no quotes)
@@ -70,7 +70,6 @@ There are then two ways to access WindChill:
    * This will make the workspace active and show it in your Creo folders list.  You're set! 
 
 **For non-Creo users** (or quick browsing of parts), simply type <https://academic.ptc.com/Windchill> in your web browswer.  You will be asked for your password and then will see the team workspace.
-TBS - WindChill setup.
 
 ## Develop the CAD projects
 
