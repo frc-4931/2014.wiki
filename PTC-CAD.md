@@ -38,7 +38,7 @@ The next steps depend on whether you are using the team workspace in WindChill, 
 
 Let's say you store your CAD work in a directory called "C:\CAD".  You would probably keep library files in something like "C:\CAD\Library" and C:\CAD\201x_Robot" for the robot files.  Creo must know about EVERY folder that has parts or designs in it so it can find them.  It does not automatically include subfolders.  
 
-So, look in the Library directory for a file named .  Create a text file with a basic text editor (like Notepad) and add a line for each folder you have CAD files in (and want Creo to find).  Save the file in your CAD or Library directory as "search.pro".  For our example, there would be at least three lines in the file:
+Create a text file with a basic text editor (like Notepad) and add a line for each folder you have CAD files in (and want Creo to find).  Save the file in your CAD or Library directory as "search.pro".  For our example, there would be at least three lines in the file:
   * "C:\CAD"
   * "C:\CAD\Library"
   * "C"\CAD\2015_Robot"
