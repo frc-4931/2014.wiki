@@ -50,7 +50,7 @@ Launch Creo, but don't load any files yet.  Instead select File->Options->Config
 PTC has very good self-paced training materials located online at:
    http://www.ptc.com/communities/academic-program/k12/tech-support/training
 
-There are two links we've used: **How to Model Almost Anything (HTMAA)**, and the **Primer**.   We recommend starting out with Exercise 1 of HTMAA to learn the basics, then jump around in the Exercises to cover material you want to learn.  Exercise 6 is a very good one as it shows how to build a working FTC drive train -- useful technique for FRC too!  Again, the Primer teaches you how to build and assemble some custom parts, but unless you're doing 3D printing you will not do too much of that.  HTMAA covers using existing parts to make things, which is directly applicable to FRC and FTC once you get the KOP.  
+There are two links we've used: **How to Model Almost Anything (HTMAA)**, and the **Primer**.   We recommend starting out with Exercise 1 of HTMAA to learn the basics, then jump around in the Exercises to cover material you want to learn.  Exercise 6 is a very good one as it shows how to build a working FTC drive train -- a very useful technique for FRC too!  The Primer teaches you how to build and assemble some custom parts, which is great for 3D printing and making parts that we machine, not buy.  HTMAA really covers using existing parts to make things, which is more applicable to FRC and FTC once you get the KOP.  
 
 ### Set up WindChill
 
