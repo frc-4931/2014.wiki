@@ -60,9 +60,15 @@ There are then two ways to access WindChill:
 * **For Creo users**, WindChill is integrated right in to Creo Parametric.  Start Creo Parametric and:
    * select File -> Manage Session -> Server Management
    * select Server -> Register New Server in the dialog box that appears
-   * Type "Team Project" for Name and <https://academic.ptc.com/Windchill> for the Location.
+   * Type "Team Project" for Name (no quotes)
+   * Type "https://academic.ptc.com/Windchill" for the Location (no quotes)
+   * Hit the "Check..." button.  
+   * If all is good, you'll be asked for your PTC.com login.  Do that & hit ok.
+   * Wait for "Team Project" to appear in the Server List.  
+   * Click on it and you'll see a list of workspaces show below (most folks will just have one).  
+   * Right-click on the one you want and select "Activate & Set Primary".  
+   * This will make the workspace active and show it in your Creo folders list.  You're set! 
 
-Hit the "Check..." button.  If all is good, you'll be asked for your PTC.com login.  Do that, hit ok, and then wait for "Team Project" to appear in the Server List.  Click on it and you'll see a list of workspaces show below (most folks will just have one).  Right-click on the one you want and select "Activate & Set Primary".  This will make the workspace active and show it in your Creo folders list.  You're set! 
 **For non-Creo users** (or quick browsing of parts), simply type <https://academic.ptc.com/Windchill> in your web browswer.  You will be asked for your password and then will see the team workspace.
 TBS - WindChill setup.
 
