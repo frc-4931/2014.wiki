@@ -36,7 +36,7 @@ The "Rename from Workspace" screen will appear.  Each part will have a "New Name
 * It can include special characters like ", &, /, etc.
 * If this is a dependent part we'll never use again, any old name will do.  Otherwise choose a detailed & descriptive name so you can easily find it again.
 
-**Filename** The internal storage name in Windchill
+**Filename)** The internal storage name in Windchill
 * This has to be short (31 characters or less)
 * It is also searchable, from both Windchill and the Creo File Dialog
 * It cannot include any special characters, only a-z and 0-9
