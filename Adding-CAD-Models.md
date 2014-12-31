@@ -27,7 +27,7 @@ Select "Workspace" from the Common Folders on the left side of the screen.  You'
 
 The first thing we need to do is make sure we have good part descriptions & filenames.  We need to be able to find the parts easily via searches and get a good part number for the Bill of Materials (BOM) and ordering.  First, select the checkbox at the start of each row containing a **part**.  Do not do assemblies yet - WindChill won't let you rename dependent parts/assemblies and parent assemblies at the same time.  Go up to the File Menu in WindChill (not Creo) and select Rename.
 
-The "Rename from Workspace" screen will appear.  Each part will have a "New Name" and a "New Filename" you can add/edit.  You do not have to do this for every part, if the defaults are fine.  Here are the details on each:
+The "Rename from Workspace" screen will appear.  Each part will have a "New Name" and a "New Filename" you can add/edit.  You do not have to do this for every part if the defaults are ok.  Here are the details on each:
 
 **Name)** A common description of the part
 * It is searchable, so make sure it has keywords you want to find (sizes, colors, materials, etc.)
