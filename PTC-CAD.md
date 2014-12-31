@@ -10,18 +10,21 @@ There are several advantages to using PTC CAD for robot design:
 
 ## Tools
 
-* **PTC Creo** - PTC Creo is the program necessary to create CAD files. An Educational license of Creo is available to all FIRST teams.
-* **PTC Simulate** - TBS.
-* **PTC Direct** - TBS.
-* **PTC MathCAD** - TBS.
-* **PTC WindChill** - TBS.
+* **PTC Creo** - Creo Parametric is the program necessary to create 3D CAD files while Creo Direct is the 2D version.  We will primarily use Creo Parametric for its 3D modeling and visualization capabilities.
+* **PTC Simulate** - PTC Creo Simulate provides structural and thermal simulation capabilities. This app gives users early insight into how their design will perform and can reduce the time and cost associated with physical prototyping.  We will use it to look for high load/stress forces, robot appendage travels during motion, etc.
+* **PTC MathCAD** - Mathcad is a visual "notebook" for solving, analyzing, and sharing engineering calculations.
+* **PTC WindChill** - Windchill helps teams manage their products through all phases of its lifecycle. It will be the central repository for all of our CAD information - allowing multiple users to share, view, and edit CAD files with or without having the CAD tools installed.
+
+Educational licenses for ALL these products are available to FIRST teams.
 
 ### Install the tools
 
 There are several things that must be done one time before you can start CAD'ing on your own Windows computer. You will likely need to install all of these.  NOTE: If you are using Mac OS or Linux, you'll have to run this in a Windows emulator as these are Windows only tools right now.
 
 1. **Install PTC Creo** - Start by going to http://www.ptc.com/communities/academic-program/products/free-software.  Select the right option (mentors should use "I am a K-12 Educator"), then register or sign in and you should get an email from PTC with the location of the installation files.  Follow those instructions to download PTC and create an install DVD (you can also borrow one of the team DVD's).  
-2. **Install WindChill** - TBS.
+2. **Install WindChill** - There is no installation for WindChill as it is simply a browser & Creo plug-in.  You will first need access to our team project, so you will need to contact a team mentor for an invitation.  Once you get that, you simply "Join" the project (you will have to create a PTC.com account if you haven't already).  There are then two ways to access WindChill:
+* For Creo users, WindChill is integrated right in.  To set it up, start Creo Parametric and select File->Manage Session->Server Management.  Now select Server->Register New Server in the dialog box that appears.  It will ask you for a Name and Location.  Type "Team Project" for name and <https://academic.ptc.com/Windchill> for the location.  Hit the "Check..." button.  If all is good, you'll be asked for your PTC.com login.  Do that, hit ok, and then wait for "Team Project" to appear in the Server List.  Click on it and you'll see a list of workspaces show below (most folks will just have one).  Right-click on the one you want and select "Activate & Set Primary".  This will make the workspace active and show it in your Creo folders list.  You're set! 
+* For non-Creo users (or quick browsing of parts), simply type <https://academic.ptc.com/Windchill> in your web browswer.  You will be asked for your password and then will see the team workspace.
 3. **Install MathCAD** - TBS.
 
 ### Set up Creo
