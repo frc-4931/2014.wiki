@@ -13,4 +13,4 @@
 * [[Other 2014 robots|2014-Robots]]
 * [[Lessons Learned|Competition Lessons Learned]]
 * [[Set up CAD|PTC CAD]]
-* [[Adding CAD PArts|Adding-CAD-Models]]
+* [[Adding CAD Models|Adding-CAD-Models]]
