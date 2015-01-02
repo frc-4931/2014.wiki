@@ -28,4 +28,4 @@ There are are some tools and applications that you may want to install locally o
 
 * The [GitHub for Mac](http://mac.github.com) or [GitHub for Windows](http://windows.github.com) desktop applications allow you to upload and manage the [files and code in our repository](https://github.com/frc-4931/2014). All other GitHub functionality (wiki, issues, reading files/code, etc.) is all accessible online via your browser.
 * Java FRC Integrated Development Environment (IDE) is available [online](http://wpilib.screenstepslive.com/s/3120/m/7885).  *At this time, our team is using Java.*
-* PTC Creo is available for Computer Aided Design (CAD).  See our [CAD page](Setup CAD).
+* PTC Creo is available for Computer Aided Design (CAD).  See our [CAD page](Set up CAD).
