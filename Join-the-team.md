@@ -27,6 +27,5 @@ To join the team, there are a couple of steps you need to perform:
 There are are some tools and applications that you may want to install locally on your laptop or computer. These are not required, and not all students will need them.
 
 * The [GitHub for Mac](http://mac.github.com) or [GitHub for Windows](http://windows.github.com) desktop applications allow you to upload and manage the [files and code in our repository](https://github.com/frc-4931/2014). All other GitHub functionality (wiki, issues, reading files/code, etc.) is all accessible online via your browser.
-* National Instruments LabVIEW FRC 2013 is the graphical programming environment used to program the robots. This is only installable via a CD (see Mr. Johnson), but once installed it should download the updates. *At this time, our team is only using LabVIEW.*
-* Wind River C/C++ environment is the development environment for using the C/C++ languages to program the robots. This is only installable via a CD (see Mr. Johnson). *At this time, our team is _not_ using C/C++, but we plan to consider it after the 2014 competition.*
-* Java FRC Integrated Development Environment (IDE) is available [online](http://wpilib.screenstepslive.com/s/3120/m/7885).  *At this time, our team is _considering_ using Java.*
+* Java FRC Integrated Development Environment (IDE) is available [online](http://wpilib.screenstepslive.com/s/3120/m/7885).  *At this time, our team is using Java.*
+* PTC Creo is available for Computer Aided Design (CAD).  See our [CAD page](Setup CAD).
