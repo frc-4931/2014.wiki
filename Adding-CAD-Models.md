@@ -25,7 +25,7 @@ _NOTE: Parts **cannot** be renamed once they exist in WindChill.  So make very s
 
 Select "Workspace" from the Common Folders on the left side of the screen.  You'll see our parts database on the right side in a WindChill browser window.  Your new part(s) will be shown with blue +'s and red asterisks in first few columns.  You may need to scroll to the bottom of the list to see them (or click on the second/third column header to re-sort the list by old/new parts).  There may be more than one part shown if you've loaded an assembly of parts - each part in the assembly will also be listed.
 
-The first thing we need to do is make sure we have good part descriptions & filenames.  We need to be able to find the parts easily via searches and get a good part number for the Bill of Materials (BOM) and ordering.  First, select the checkbox at the start of each row containing a **part**.  Do not do assemblies yet - WindChill won't let you rename dependent parts/assemblies and parent assemblies at the same time.  Go up to the File Menu in WindChill (not Creo) and select Rename.
+The first thing we need to do is make sure we have good part descriptions & filenames.  We need to be able to find the parts easily via searches and get a good part number for the Bill of Materials (BOM) and ordering.  First, select the checkbox at the start of each row containing an item to rename.  Go up to the File Menu in WindChill (not Creo) and select Rename.
 
 The "Rename from Workspace" screen will appear.  Each part will have a "New Name" and a "New Filename" you can add/edit.  You do not have to do this for every part if the defaults are ok.  Here are the details on each:
 
@@ -43,8 +43,6 @@ The "Rename from Workspace" screen will appear.  Each part will have a "New Name
 * It should be the part number (.prt) or description of the assembly.
 
 Once you have renamed each part, click OK to rename the parts.  If it was successful, you'll return to the parts database window in Creo & WindChill.  If not, you'll see a error message at the bottom of the window.  Select the Red circle with a white dash icon to bring up the details window.  Click on the most recent failure and drill down to find out why the rename failed.  It's often because the **Filename** is too long, has special characters, or already exists.  Correct the problem and try again.
-
-Now go back and do the assemblies.  Always do the parent assembly last, by itself, since none of its dependents can be renamed at the same time.
 
 ###Importing into WindChill
 Now that your part is all named and ready to go, it is time to import it into the team database.  Select the checkbox at the beginning of each row for the parts you want to import.  Select the "Check in object" icon (white square with blue triangle in the lower left corner under the Edit menu).  
