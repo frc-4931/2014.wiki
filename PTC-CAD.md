@@ -77,3 +77,8 @@ There are then two ways to access WindChill:
 Once all of this setup work has been done, it should not have to be done again. That means that from now on, you can edit and design the team's CAD files on your computer.
 
 At any given time, you should only be working on a single project. All the CAD projects are independent of each other, and represent different designs. Current projects are often prototypes, and we'll probably create a single project for each specific robot that Team 4931 builds. That project can evolve as the robot evolves.  We can even take completed, working designs and turn them into "libraries" for use on later robots!
+
+## Troubleshooting
+
+**Browser Error** when trying to connect to Windchill.  This seems to be caused when you have a PTC.com account, but you have not "Joined" the team's Windchill project.  If you cannot find the Windchill invite email we sent to you a while back, send us a note so we can re-invite you.  This should fix the connection problem.
+**Ribbon looks funny, doesn't zoom to a surface when extruding, or can't set material properties**  This seems to happen when you have not run the "Configure for Schools" script.  Not only does that set the measurement units, but it appears to also set the menus and several default options  to make the program easier to use.
