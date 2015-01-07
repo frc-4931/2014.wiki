@@ -81,4 +81,5 @@ At any given time, you should only be working on a single project. All the CAD p
 ## Troubleshooting
 
 **Browser Error** when trying to connect to Windchill.  This seems to be caused when you have a PTC.com account, but you have not "Joined" the team's Windchill project.  If you cannot find the Windchill invite email we sent to you a while back, send us a note so we can re-invite you.  This should fix the connection problem.
+
 **Ribbon looks funny, doesn't zoom to a surface when extruding, or can't set material properties**  This seems to happen when you have not run the "Configure for Schools" script.  Not only does that set the measurement units, but it appears to also set the menus and several default options  to make the program easier to use.
