@@ -15,3 +15,4 @@
 * [[Set up CAD|PTC CAD]]
 * [[Adding CAD Models|Adding-CAD-Models]]
 * [[Electrical|Electrical]]
+* [[Sensors|Sensors]]
