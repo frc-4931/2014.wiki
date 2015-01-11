@@ -14,3 +14,4 @@
 * [[Lessons Learned|Competition Lessons Learned]]
 * [[Set up CAD|PTC CAD]]
 * [[Adding CAD Models|Adding-CAD-Models]]
+* [[Electrical|Electrical]]
