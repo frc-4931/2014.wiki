@@ -28,7 +28,7 @@ There are several things that must be done one time before you can start CAD'ing
 ### Set up Creo
 
 If you have not already, first follow the instructions in the "Configure for Schools" pdf to have Creo default to the right units and drawing types:
-* http:apps.ptc.com/schools/references/config_creo_schools.pdf
+* http://apps.ptc.com/schools/references/config_creo_schools.pdf
 
 The next steps depend on whether you are using the team workspace in WindChill, your local hard drive, or both.  
 
